@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "shows": [
+    {
+      "id": "trippin",
+      "title": "BUNT., Mapei - TRIPPIN",
+      "bpm": 175.18,
+      "durationMs": 181464,
+      "file": "shows/trippin.show.json",
+      "sha": "56e18ca9a533f3f1",
+      "bytes": 267429
+    }
+  ]
+}
