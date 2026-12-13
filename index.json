@@ -2,6 +2,15 @@
   "version": 1,
   "shows": [
     {
+      "id": "apple",
+      "title": "horsegiirL - an apple a day",
+      "bpm": 170.0,
+      "durationMs": 318137,
+      "file": "shows/apple.show.json",
+      "sha": "bc9b726b61746314",
+      "bytes": 465631
+    },
+    {
       "id": "bangkok",
       "title": "Murray Head - One Night in Bangkok",
       "bpm": 107.67,
