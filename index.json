@@ -7,8 +7,8 @@
       "bpm": 108.6,
       "durationMs": 235227,
       "file": "shows/bangkok.show.json",
-      "sha": "b4550aeb97ef3cfc",
-      "bytes": 347178
+      "sha": "51fa6e77b62aaaf3",
+      "bytes": 347270
     },
     {
       "id": "trippin",
@@ -16,8 +16,8 @@
       "bpm": 175.18,
       "durationMs": 181464,
       "file": "shows/trippin.show.json",
-      "sha": "56e18ca9a533f3f1",
-      "bytes": 267429
+      "sha": "792396df3f0bd3d1",
+      "bytes": 267543
     },
     {
       "id": "yesterday",
