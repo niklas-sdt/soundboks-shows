@@ -7,8 +7,8 @@
       "bpm": 107.67,
       "durationMs": 235227,
       "file": "shows/bangkok.show.json",
-      "sha": "02737a5110d8fa7e",
-      "bytes": 345996
+      "sha": "54366b591f72636d",
+      "bytes": 346358
     },
     {
       "id": "europapa",
@@ -16,8 +16,8 @@
       "bpm": 160.0,
       "durationMs": 160229,
       "file": "shows/europapa.show.json",
-      "sha": "816d36623c27a5f7",
-      "bytes": 239832
+      "sha": "d7090f0a909a3558",
+      "bytes": 239895
     },
     {
       "id": "trippin",
@@ -25,8 +25,8 @@
       "bpm": 175.18,
       "durationMs": 181464,
       "file": "shows/trippin.show.json",
-      "sha": "792396df3f0bd3d1",
-      "bytes": 267543
+      "sha": "d6f3e17f8a0febef",
+      "bytes": 267558
     },
     {
       "id": "yesterday",
@@ -34,8 +34,8 @@
       "bpm": 127.48,
       "durationMs": 149954,
       "file": "shows/yesterday.show.json",
-      "sha": "38f87ade5d783fb1",
-      "bytes": 222468
+      "sha": "6408fca66d8039ba",
+      "bytes": 222901
     }
   ]
 }
