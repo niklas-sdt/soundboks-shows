@@ -2,6 +2,15 @@
   "version": 1,
   "shows": [
     {
+      "id": "bangkok",
+      "title": "Murray Head - One Night in Bangkok",
+      "bpm": 108.6,
+      "durationMs": 235227,
+      "file": "shows/bangkok.show.json",
+      "sha": "b4550aeb97ef3cfc",
+      "bytes": 347178
+    },
+    {
       "id": "trippin",
       "title": "BUNT., Mapei - TRIPPIN",
       "bpm": 175.18,
