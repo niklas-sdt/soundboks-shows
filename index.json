@@ -9,6 +9,15 @@
       "file": "shows/trippin.show.json",
       "sha": "56e18ca9a533f3f1",
       "bytes": 267429
+    },
+    {
+      "id": "yesterday",
+      "title": "Daniel Leggs - Yesterday",
+      "bpm": 127.48,
+      "durationMs": 149954,
+      "file": "shows/yesterday.show.json",
+      "sha": "5cc416ac9d90e73f",
+      "bytes": 222652
     }
   ]
 }
