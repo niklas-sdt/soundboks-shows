@@ -11,6 +11,15 @@
       "bytes": 347270
     },
     {
+      "id": "europapa",
+      "title": "Joost - Europapa",
+      "bpm": 160.0,
+      "durationMs": 160229,
+      "file": "shows/europapa.show.json",
+      "sha": "a3d085ba12b37717",
+      "bytes": 239832
+    },
+    {
       "id": "trippin",
       "title": "BUNT., Mapei - TRIPPIN",
       "bpm": 175.18,

@@ -4,5 +4,6 @@ Pre-choreographed 40 Hz `SL_DIRECT` lightshow bundles auto-synced by the Soundbo
 
 ## Available Shows
 - **Murray Head - One Night in Bangkok** (`bangkok`, 108.6 BPM, 339 KB)
+- **Joost - Europapa** (`europapa`, 160.0 BPM, 234 KB)
 - **BUNT., Mapei - TRIPPIN** (`trippin`, 175.18 BPM, 261 KB)
 - **Daniel Leggs - Yesterday** (`yesterday`, 127.48 BPM, 217 KB)
