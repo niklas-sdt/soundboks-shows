@@ -20,6 +20,15 @@
       "bytes": 346358
     },
     {
+      "id": "desire",
+      "title": "Ian Asher, Olly Alexander - Desire",
+      "bpm": 138.0,
+      "durationMs": 158841,
+      "file": "shows/desire.show.json",
+      "sha": "ec0e98c1678e2b5b",
+      "bytes": 236195
+    },
+    {
       "id": "europapa",
       "title": "Joost - Europapa",
       "bpm": 160.0,
