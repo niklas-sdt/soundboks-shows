@@ -48,10 +48,19 @@
     },
     {
       "id": "yesterday",
+      "title": "Daniel Leggs - Yesterday (Astra 6.3)",
+      "bpm": 127.5,
+      "durationMs": 149954,
+      "file": "shows/yesterday.show.json",
+      "sha": "c286755e975f76dc",
+      "bytes": 231368
+    },
+    {
+      "id": "yesterday",
       "title": "Daniel Leggs - Yesterday",
       "bpm": 127.48,
       "durationMs": 149955,
-      "file": "shows/yesterday.show.json",
+      "file": "shows/yesterday_v7.bak.show.json",
       "sha": "80349a088ec023f0",
       "bytes": 221437
     }
