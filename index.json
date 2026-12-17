@@ -47,6 +47,15 @@
       "bytes": 308653
     },
     {
+      "id": "turn_on_the_lights",
+      "title": "Fred again.. & SHM - Turn On The Lights again.. (Astra+)",
+      "bpm": 132,
+      "durationMs": 267968,
+      "file": "shows/turn_on_the_lights.show.json",
+      "sha": "afb4d5f51498f0b8",
+      "bytes": 405997
+    },
+    {
       "id": "yesterday",
       "title": "Daniel Leggs - Yesterday (Astra+)",
       "bpm": 127.5,

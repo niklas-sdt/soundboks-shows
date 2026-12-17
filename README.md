@@ -8,4 +8,5 @@ Pre-choreographed 40 Hz `SL_DIRECT` lightshow bundles auto-synced by the Soundbo
 - **Ian Asher, Olly Alexander - Desire (Astra+)** (`desire`, 138 BPM, 235 KB)
 - **Joost - Europapa (Astra+)** (`europapa`, 160 BPM, 244 KB)
 - **BUNT., Mapei - TRIPPIN (Astra+)** (`trippin`, 175 BPM, 301 KB)
+- **Fred again.. & SHM - Turn On The Lights again.. (Astra+)** (`turn_on_the_lights`, 132 BPM, 396 KB)
 - **Daniel Leggs - Yesterday (Astra+)** (`yesterday`, 127.5 BPM, 223 KB)
