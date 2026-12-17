@@ -3,57 +3,57 @@
   "shows": [
     {
       "id": "apple",
-      "title": "horsegiirL - an apple a day",
-      "bpm": 170.0,
+      "title": "horsegiirL - an apple a day (Astra+)",
+      "bpm": 170,
       "durationMs": 318137,
       "file": "shows/apple.show.json",
-      "sha": "bc9b726b61746314",
-      "bytes": 465631
+      "sha": "bfe7af6531963558",
+      "bytes": 469238
     },
     {
       "id": "bangkok",
-      "title": "Murray Head - One Night in Bangkok",
-      "bpm": 107.67,
+      "title": "Murray Head - One Night in Bangkok (Astra+)",
+      "bpm": 108.679311,
       "durationMs": 235227,
       "file": "shows/bangkok.show.json",
-      "sha": "54366b591f72636d",
-      "bytes": 346358
+      "sha": "27897c99936f0416",
+      "bytes": 352932
     },
     {
       "id": "desire",
-      "title": "Ian Asher, Olly Alexander - Desire",
-      "bpm": 138.0,
+      "title": "Ian Asher, Olly Alexander - Desire (Astra+)",
+      "bpm": 138,
       "durationMs": 158841,
       "file": "shows/desire.show.json",
-      "sha": "ec0e98c1678e2b5b",
-      "bytes": 236195
+      "sha": "fe12d10fd7fd66a4",
+      "bytes": 240741
     },
     {
       "id": "europapa",
-      "title": "Joost - Europapa",
-      "bpm": 160.0,
+      "title": "Joost - Europapa (Astra+)",
+      "bpm": 160,
       "durationMs": 160229,
       "file": "shows/europapa.show.json",
-      "sha": "a2b47783a71ef075",
-      "bytes": 236855
+      "sha": "de57fc285640d8e3",
+      "bytes": 249771
     },
     {
       "id": "trippin",
-      "title": "BUNT., Mapei - TRIPPIN",
-      "bpm": 174.98,
+      "title": "BUNT., Mapei - TRIPPIN (Astra+)",
+      "bpm": 175,
       "durationMs": 202884,
       "file": "shows/trippin.show.json",
-      "sha": "529cc19bf5fffbfe",
-      "bytes": 297969
+      "sha": "a38e3469c0ddacc1",
+      "bytes": 308653
     },
     {
       "id": "yesterday",
-      "title": "Daniel Leggs - Yesterday (Astra 6.3)",
+      "title": "Daniel Leggs - Yesterday (Astra+)",
       "bpm": 127.5,
       "durationMs": 149954,
       "file": "shows/yesterday.show.json",
-      "sha": "c286755e975f76dc",
-      "bytes": 231368
+      "sha": "4ad1e3d77df24855",
+      "bytes": 227927
     }
   ]
 }
