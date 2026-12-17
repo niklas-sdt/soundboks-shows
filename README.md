@@ -7,6 +7,7 @@ Pre-choreographed 40 Hz `SL_DIRECT` lightshow bundles auto-synced by the Soundbo
 - **Murray Head - One Night in Bangkok (Astra+)** (`bangkok`, 108.679311 BPM, 345 KB)
 - **Ian Asher, Olly Alexander - Desire (Astra+)** (`desire`, 138 BPM, 235 KB)
 - **Joost - Europapa (Astra+)** (`europapa`, 160 BPM, 244 KB)
+- **Lavern, Francis Lai - La leçon particulière (Astra+)** (`lecon`, 126 BPM, 235 KB)
 - **Skrillex, Missy Elliott, Mr. Oizo - RATATA (Astra+)** (`ratata`, 124 BPM, 189 KB)
 - **Armin van Buuren - This Is A Test (Astra+)** (`this_is_a_test`, 130 BPM, 353 KB)
 - **BUNT., Mapei - TRIPPIN (Astra+)** (`trippin`, 175 BPM, 301 KB)

@@ -38,6 +38,15 @@
       "bytes": 249771
     },
     {
+      "id": "lecon",
+      "title": "Lavern, Francis Lai - La le\u00e7on particuli\u00e8re (Astra+)",
+      "bpm": 126,
+      "durationMs": 154250,
+      "file": "shows/lecon.show.json",
+      "sha": "de7a2c624a6335ee",
+      "bytes": 240654
+    },
+    {
       "id": "ratata",
       "title": "Skrillex, Missy Elliott, Mr. Oizo - RATATA (Astra+)",
       "bpm": 124,
