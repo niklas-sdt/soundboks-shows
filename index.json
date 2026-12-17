@@ -38,6 +38,15 @@
       "bytes": 249771
     },
     {
+      "id": "ratata",
+      "title": "Skrillex, Missy Elliott, Mr. Oizo - RATATA (Astra+)",
+      "bpm": 124,
+      "durationMs": 126781,
+      "file": "shows/ratata.show.json",
+      "sha": "b860320e9aaebf40",
+      "bytes": 193640
+    },
+    {
       "id": "this_is_a_test",
       "title": "Armin van Buuren - This Is A Test (Astra+)",
       "bpm": 130,
