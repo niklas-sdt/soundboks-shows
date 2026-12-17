@@ -38,6 +38,15 @@
       "bytes": 249771
     },
     {
+      "id": "this_is_a_test",
+      "title": "Armin van Buuren - This Is A Test (Astra+)",
+      "bpm": 130,
+      "durationMs": 235285,
+      "file": "shows/this_is_a_test.show.json",
+      "sha": "dcff8cfe9f9b764e",
+      "bytes": 361661
+    },
+    {
       "id": "trippin",
       "title": "BUNT., Mapei - TRIPPIN (Astra+)",
       "bpm": 175,
