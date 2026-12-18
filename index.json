@@ -20,6 +20,15 @@
       "bytes": 352932
     },
     {
+      "id": "delbar",
+      "title": "Valy - Delbar (Astra+)",
+      "bpm": 140,
+      "durationMs": 228368,
+      "file": "shows/delbar.show.json",
+      "sha": "c123053dfceee4eb",
+      "bytes": 346289
+    },
+    {
       "id": "desire",
       "title": "Ian Asher, Olly Alexander - Desire (Astra+)",
       "bpm": 138,
