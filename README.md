@@ -5,6 +5,7 @@ Pre-choreographed 40 Hz `SL_DIRECT` lightshow bundles auto-synced by the Soundbo
 ## Available Shows
 - **horsegiirL - an apple a day (Astra+)** (`apple`, 170 BPM, 458 KB)
 - **Murray Head - One Night in Bangkok (Astra+)** (`bangkok`, 108.679311 BPM, 345 KB)
+- **BUNT., Nate Traveller - Clouds (Astra+)** (`clouds`, 130 BPM, 233 KB)
 - **Dexys Midnight Runners - Come On Eileen (Astra+)** (`come_on_eileen`, 105.76 BPM, 417 KB)
 - **Valy - Delbar (Astra+)** (`delbar`, 140 BPM, 338 KB)
 - **Ian Asher, Olly Alexander - Desire (Astra+)** (`desire`, 138 BPM, 235 KB)
