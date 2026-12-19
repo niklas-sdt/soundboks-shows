@@ -29,6 +29,15 @@
       "bytes": 352932
     },
     {
+      "id": "beauty_and_a_beat",
+      "title": "Justin Bieber, Nicki Minaj - Beauty and a Beat (Astra+)",
+      "bpm": 128,
+      "durationMs": 228206,
+      "file": "shows/beauty_and_a_beat.show.json",
+      "sha": "7c70a4b60f31356d",
+      "bytes": 341748
+    },
+    {
       "id": "clouds",
       "title": "BUNT., Nate Traveller - Clouds (Astra+)",
       "bpm": 130,
