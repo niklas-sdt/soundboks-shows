@@ -128,6 +128,15 @@
       "bytes": 335410
     },
     {
+      "id": "on_fire",
+      "title": "So Juice, Fantasm - On Fire (Astra+)",
+      "bpm": 160,
+      "durationMs": 144358,
+      "file": "shows/on_fire.show.json",
+      "sha": "8594523607c94e2c",
+      "bytes": 222112
+    },
+    {
       "id": "ratata",
       "title": "Skrillex, Missy Elliott, Mr. Oizo - RATATA (Astra+)",
       "bpm": 124,
