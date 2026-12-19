@@ -65,6 +65,15 @@
       "bytes": 249771
     },
     {
+      "id": "happiness_is_so_sad",
+      "title": "Swedish House Mafia, Lykke Li - Happiness Is So Sad (Astra+)",
+      "bpm": 134,
+      "durationMs": 232850,
+      "file": "shows/happiness_is_so_sad.show.json",
+      "sha": "af786747c6f29b9c",
+      "bytes": 346565
+    },
+    {
       "id": "heaven_takes_you_home",
       "title": "Swedish House Mafia, Constance Power - Heaven Takes You Home (feat. Connie Constance) (Astra+)",
       "bpm": 125,

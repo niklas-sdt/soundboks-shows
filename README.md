@@ -10,6 +10,7 @@ Pre-choreographed 40 Hz `SL_DIRECT` lightshow bundles auto-synced by the Soundbo
 - **Valy - Delbar (Astra+)** (`delbar`, 140 BPM, 338 KB)
 - **Ian Asher, Olly Alexander - Desire (Astra+)** (`desire`, 138 BPM, 235 KB)
 - **Joost - Europapa (Astra+)** (`europapa`, 160 BPM, 244 KB)
+- **Swedish House Mafia, Lykke Li - Happiness Is So Sad (Astra+)** (`happiness_is_so_sad`, 134 BPM, 338 KB)
 - **Swedish House Mafia, Constance Power - Heaven Takes You Home (feat. Connie Constance) (Astra+)** (`heaven_takes_you_home`, 125 BPM, 312 KB)
 - **Lavern, Francis Lai - La leçon particulière (Astra+)** (`lecon`, 126 BPM, 235 KB)
 - **The Killers - Mr. Brightside (Astra+)** (`mr_brightside`, 148 BPM, 328 KB)
