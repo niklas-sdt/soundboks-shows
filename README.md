@@ -11,6 +11,7 @@ Pre-choreographed 40 Hz `SL_DIRECT` lightshow bundles auto-synced by the Soundbo
 - **Dexys Midnight Runners - Come On Eileen (Astra+)** (`come_on_eileen`, 105.76 BPM, 417 KB)
 - **Valy - Delbar (Astra+)** (`delbar`, 140 BPM, 338 KB)
 - **Ian Asher, Olly Alexander - Desire (Astra+)** (`desire`, 138 BPM, 235 KB)
+- **Kendrick Lamar - DNA. (Astra+)** (`dna`, 140 BPM, 293 KB)
 - **Joost - Europapa (Astra+)** (`europapa`, 160 BPM, 244 KB)
 - **ABBA - Gimme! Gimme! Gimme! (A Man After Midnight) (Astra+)** (`gimme_gimme_gimme`, 120 BPM, 423 KB)
 - **Swedish House Mafia, Lykke Li - Happiness Is So Sad (Astra+)** (`happiness_is_so_sad`, 134 BPM, 338 KB)

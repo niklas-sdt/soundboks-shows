@@ -74,6 +74,15 @@
       "bytes": 240741
     },
     {
+      "id": "dna",
+      "title": "Kendrick Lamar - DNA. (Astra+)",
+      "bpm": 140,
+      "durationMs": 185922,
+      "file": "shows/dna.show.json",
+      "sha": "885cd9283c9635cf",
+      "bytes": 299754
+    },
+    {
       "id": "europapa",
       "title": "Joost - Europapa (Astra+)",
       "bpm": 160,
