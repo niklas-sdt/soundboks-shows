@@ -155,6 +155,15 @@
       "bytes": 193640
     },
     {
+      "id": "safe_and_sound",
+      "title": "Capital Cities - Safe and Sound (Astra+)",
+      "bpm": 117.982267,
+      "durationMs": 226232,
+      "file": "shows/safe_and_sound.show.json",
+      "sha": "cb04208b8d86ce23",
+      "bytes": 339337
+    },
+    {
       "id": "sledgehammer",
       "title": "Peter Gabriel - Sledgehammer (Astra+)",
       "bpm": 96.5276,
