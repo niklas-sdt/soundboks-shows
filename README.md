@@ -5,6 +5,7 @@ Pre-choreographed 40 Hz `SL_DIRECT` lightshow bundles auto-synced by the Soundbo
 ## Available Shows
 - **Jaques Raupé, Felix Harrer - 3 Haselnüsse (Astra+)** (`3_haseln_sse`, 150 BPM, 217 KB)
 - **horsegiirL - an apple a day (Astra+)** (`apple`, 170 BPM, 458 KB)
+- **Bad Bunny - BAILE INoLVIDABLE (Astra+)** (`baile_inolvidable`, 90 BPM, 540 KB)
 - **Murray Head - One Night in Bangkok (Astra+)** (`bangkok`, 108.679311 BPM, 345 KB)
 - **Justin Bieber, Nicki Minaj - Beauty and a Beat (Astra+)** (`beauty_and_a_beat`, 128 BPM, 334 KB)
 - **BUNT., Nate Traveller - Clouds (Astra+)** (`clouds`, 130 BPM, 233 KB)

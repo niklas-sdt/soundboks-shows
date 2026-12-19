@@ -20,6 +20,15 @@
       "bytes": 469238
     },
     {
+      "id": "baile_inolvidable",
+      "title": "Bad Bunny - BAILE INoLVIDABLE (Astra+)",
+      "bpm": 90,
+      "durationMs": 367665,
+      "file": "shows/baile_inolvidable.show.json",
+      "sha": "7d3f234a6499165c",
+      "bytes": 552619
+    },
+    {
       "id": "bangkok",
       "title": "Murray Head - One Night in Bangkok (Astra+)",
       "bpm": 108.679311,
