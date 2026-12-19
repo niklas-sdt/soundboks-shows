@@ -83,6 +83,15 @@
       "bytes": 193640
     },
     {
+      "id": "sledgehammer",
+      "title": "Peter Gabriel - Sledgehammer (Astra+)",
+      "bpm": 96.5276,
+      "durationMs": 312726,
+      "file": "shows/sledgehammer.show.json",
+      "sha": "f7a7b778ad5595f4",
+      "bytes": 466564
+    },
+    {
       "id": "this_is_a_test",
       "title": "Armin van Buuren - This Is A Test (Astra+)",
       "bpm": 130,

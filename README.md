@@ -12,6 +12,7 @@ Pre-choreographed 40 Hz `SL_DIRECT` lightshow bundles auto-synced by the Soundbo
 - **Lavern, Francis Lai - La leçon particulière (Astra+)** (`lecon`, 126 BPM, 235 KB)
 - **The Killers - Mr. Brightside (Astra+)** (`mr_brightside`, 148 BPM, 328 KB)
 - **Skrillex, Missy Elliott, Mr. Oizo - RATATA (Astra+)** (`ratata`, 124 BPM, 189 KB)
+- **Peter Gabriel - Sledgehammer (Astra+)** (`sledgehammer`, 96.5276 BPM, 456 KB)
 - **Armin van Buuren - This Is A Test (Astra+)** (`this_is_a_test`, 130 BPM, 353 KB)
 - **BUNT., Mapei - TRIPPIN (Astra+)** (`trippin`, 175 BPM, 301 KB)
 - **Fred again.. & SHM - Turn On The Lights again.. (Astra+)** (`turn_on_the_lights`, 132 BPM, 396 KB)
