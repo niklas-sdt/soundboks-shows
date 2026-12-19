@@ -65,6 +65,15 @@
       "bytes": 249771
     },
     {
+      "id": "gimme_gimme_gimme",
+      "title": "ABBA - Gimme! Gimme! Gimme! (A Man After Midnight) (Astra+)",
+      "bpm": 120,
+      "durationMs": 292641,
+      "file": "shows/gimme_gimme_gimme.show.json",
+      "sha": "6125cf2001896239",
+      "bytes": 433091
+    },
+    {
       "id": "happiness_is_so_sad",
       "title": "Swedish House Mafia, Lykke Li - Happiness Is So Sad (Astra+)",
       "bpm": 134,
