@@ -20,6 +20,15 @@
       "bytes": 352932
     },
     {
+      "id": "come_on_eileen",
+      "title": "Dexys Midnight Runners - Come On Eileen (Astra+)",
+      "bpm": 105.76,
+      "durationMs": 287324,
+      "file": "shows/come_on_eileen.show.json",
+      "sha": "0d4d0147ff2661db",
+      "bytes": 427008
+    },
+    {
       "id": "delbar",
       "title": "Valy - Delbar (Astra+)",
       "bpm": 140,
@@ -54,6 +63,15 @@
       "file": "shows/lecon.show.json",
       "sha": "de7a2c624a6335ee",
       "bytes": 240654
+    },
+    {
+      "id": "mr_brightside",
+      "title": "The Killers - Mr. Brightside (Astra+)",
+      "bpm": 148,
+      "durationMs": 222192,
+      "file": "shows/mr_brightside.show.json",
+      "sha": "959d8a401b0863c6",
+      "bytes": 335410
     },
     {
       "id": "ratata",
