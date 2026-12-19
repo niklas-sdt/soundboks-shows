@@ -2,6 +2,15 @@
   "version": 1,
   "shows": [
     {
+      "id": "3_haseln_sse",
+      "title": "Jaques Raup\u00e9, Felix Harrer - 3 Haseln\u00fcsse (Astra+)",
+      "bpm": 150,
+      "durationMs": 148770,
+      "file": "shows/3_haseln_sse.show.json",
+      "sha": "c411670ec4e8c69c",
+      "bytes": 222485
+    },
+    {
       "id": "apple",
       "title": "horsegiirL - an apple a day (Astra+)",
       "bpm": 170,

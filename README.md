@@ -3,6 +3,7 @@
 Pre-choreographed 40 Hz `SL_DIRECT` lightshow bundles auto-synced by the Soundboks-System Party tablet app.
 
 ## Available Shows
+- **Jaques Raupé, Felix Harrer - 3 Haselnüsse (Astra+)** (`3_haseln_sse`, 150 BPM, 217 KB)
 - **horsegiirL - an apple a day (Astra+)** (`apple`, 170 BPM, 458 KB)
 - **Murray Head - One Night in Bangkok (Astra+)** (`bangkok`, 108.679311 BPM, 345 KB)
 - **BUNT., Nate Traveller - Clouds (Astra+)** (`clouds`, 130 BPM, 233 KB)
