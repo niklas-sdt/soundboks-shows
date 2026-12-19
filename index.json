@@ -65,6 +65,15 @@
       "bytes": 427008
     },
     {
+      "id": "cups_when_i_m_gone",
+      "title": "Anna Kendrick - Cups (When I'm Gone) (Astra+)",
+      "bpm": 130,
+      "durationMs": 126874,
+      "file": "shows/cups_when_i_m_gone.show.json",
+      "sha": "c6697d10855cb2bd",
+      "bytes": 193687
+    },
+    {
       "id": "delbar",
       "title": "Valy - Delbar (Astra+)",
       "bpm": 140,
