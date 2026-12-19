@@ -23,6 +23,7 @@ Pre-choreographed 40 Hz `SL_DIRECT` lightshow bundles auto-synced by the Soundbo
 - **So Juice, Fantasm - On Fire (Astra+)** (`on_fire`, 160 BPM, 217 KB)
 - **Skrillex, Missy Elliott, Mr. Oizo - RATATA (Astra+)** (`ratata`, 124 BPM, 189 KB)
 - **Capital Cities - Safe and Sound (Astra+)** (`safe_and_sound`, 117.982267 BPM, 331 KB)
+- **LMFAO - Sexy and I Know It (Astra+)** (`sexy_and_i_know_it`, 130 BPM, 291 KB)
 - **Peter Gabriel - Sledgehammer (Astra+)** (`sledgehammer`, 96.5276 BPM, 456 KB)
 - **Armin van Buuren - This Is A Test (Astra+)** (`this_is_a_test`, 130 BPM, 353 KB)
 - **BUNT., Mapei - TRIPPIN (Astra+)** (`trippin`, 175 BPM, 301 KB)
