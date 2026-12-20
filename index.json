@@ -227,6 +227,15 @@
       "bytes": 237905
     },
     {
+      "id": "maneater",
+      "title": "Nelly Furtado - Maneater (Astra+)",
+      "bpm": 132.8,
+      "durationMs": 258763,
+      "file": "shows/maneater.show.json",
+      "sha": "3007f5b5d707f98e",
+      "bytes": 384198
+    },
+    {
       "id": "meet_me_halfway",
       "title": "Black Eyed Peas - Meet Me Halfway (Astra+)",
       "bpm": 130,

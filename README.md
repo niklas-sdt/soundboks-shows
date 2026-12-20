@@ -28,6 +28,7 @@ Pre-choreographed 40 Hz `SL_DIRECT` lightshow bundles auto-synced by the Soundbo
 - **Lavern, Francis Lai - La leçon particulière (Astra+)** (`lecon`, 126 BPM, 235 KB)
 - **Avicii - Levels - Radio Edit (Astra+)** (`levels_radio_edit`, 126 BPM, 286 KB)
 - **Luca-Dante Spadafora, Niklas Dee, Octavian, Peter Plate, Ulf Leo Sommer - Mädchen auf dem Pferd (Astra+)** (`m_dchen_auf_dem_pferd`, 170 BPM, 232 KB)
+- **Nelly Furtado - Maneater (Astra+)** (`maneater`, 132.8 BPM, 375 KB)
 - **Black Eyed Peas - Meet Me Halfway (Astra+)** (`meet_me_halfway`, 130 BPM, 410 KB)
 - **The Killers - Mr. Brightside (Astra+)** (`mr_brightside`, 148 BPM, 328 KB)
 - **So Juice, Fantasm - On Fire (Astra+)** (`on_fire`, 160 BPM, 217 KB)
