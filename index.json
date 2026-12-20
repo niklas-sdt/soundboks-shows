@@ -263,6 +263,15 @@
       "bytes": 214650
     },
     {
+      "id": "promiscuous",
+      "title": "Nelly Furtado, Timbaland - Promiscuous (Astra+)",
+      "bpm": 114.3,
+      "durationMs": 242927,
+      "file": "shows/promiscuous.show.json",
+      "sha": "4b192b90544bc10c",
+      "bytes": 415123
+    },
+    {
       "id": "radw",
       "title": "Haftbefehl - RADW (Astra+)",
       "bpm": 128,
