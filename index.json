@@ -209,6 +209,15 @@
       "bytes": 237905
     },
     {
+      "id": "meet_me_halfway",
+      "title": "Black Eyed Peas - Meet Me Halfway (Astra+)",
+      "bpm": 130,
+      "durationMs": 284398,
+      "file": "shows/meet_me_halfway.show.json",
+      "sha": "48794f9dc06f6952",
+      "bytes": 419676
+    },
+    {
       "id": "mr_brightside",
       "title": "The Killers - Mr. Brightside (Astra+)",
       "bpm": 148,
