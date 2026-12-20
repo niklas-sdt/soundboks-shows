@@ -37,6 +37,7 @@ Pre-choreographed 40 Hz `SL_DIRECT` lightshow bundles auto-synced by the Soundbo
 - **Nelly Furtado, Timbaland - Promiscuous (Astra+)** (`promiscuous`, 114.3 BPM, 405 KB)
 - **Haftbefehl - RADW (Astra+)** (`radw`, 128 BPM, 280 KB)
 - **Skrillex, Missy Elliott, Mr. Oizo - RATATA (Astra+)** (`ratata`, 124 BPM, 189 KB)
+- **Rihanna - S&M (Astra+)** (`s_m`, 128 BPM, 350 KB)
 - **Capital Cities - Safe and Sound (Astra+)** (`safe_and_sound`, 117.982267 BPM, 331 KB)
 - **Paula Carolina, Marti Fischer - Schreien! - Turbo Remix (Astra+)** (`schreien_turbo_remix`, 182 BPM, 241 KB)
 - **LMFAO - Sexy and I Know It (Astra+)** (`sexy_and_i_know_it`, 130 BPM, 291 KB)

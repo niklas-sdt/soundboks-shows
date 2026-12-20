@@ -308,6 +308,15 @@
       "bytes": 193640
     },
     {
+      "id": "s_m",
+      "title": "Rihanna - S&M (Astra+)",
+      "bpm": 128,
+      "durationMs": 243508,
+      "file": "shows/s_m.show.json",
+      "sha": "300164a2aa5decb8",
+      "bytes": 358141
+    },
+    {
       "id": "safe_and_sound",
       "title": "Capital Cities - Safe and Sound (Astra+)",
       "bpm": 117.982267,
