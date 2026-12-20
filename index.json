@@ -254,6 +254,15 @@
       "bytes": 302333
     },
     {
+      "id": "tommi",
+      "title": "AnnenMayKantereit - Tommi (Live) (Astra+)",
+      "bpm": 104,
+      "durationMs": 289339,
+      "file": "shows/tommi.show.json",
+      "sha": "9ca42a680b30a0a4",
+      "bytes": 427208
+    },
+    {
       "id": "trippin",
       "title": "BUNT., Mapei - TRIPPIN (Astra+)",
       "bpm": 175,
