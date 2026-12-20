@@ -137,6 +137,15 @@
       "bytes": 287817
     },
     {
+      "id": "gas_gas",
+      "title": "Goran Bregovi\u0107 - Gas Gas (Astra+)",
+      "bpm": 171,
+      "durationMs": 183020,
+      "file": "shows/gas_gas.show.json",
+      "sha": "a0bdc03aa191705c",
+      "bytes": 280652
+    },
+    {
       "id": "gimme_gimme_gimme",
       "title": "ABBA - Gimme! Gimme! Gimme! (A Man After Midnight) (Astra+)",
       "bpm": 120,

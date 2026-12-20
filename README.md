@@ -18,6 +18,7 @@ Pre-choreographed 40 Hz `SL_DIRECT` lightshow bundles auto-synced by the Soundbo
 - **Joost - Europapa (Astra+)** (`europapa`, 160 BPM, 244 KB)
 - **Gorillaz - Feel Good Inc. (Astra+)** (`feel_good_inc`, 92.29 BPM, 323 KB)
 - **Travis Scott, Playboi Carti - FE!N (Astra+)** (`fein`, 148 BPM, 281 KB)
+- **Goran Bregović - Gas Gas (Astra+)** (`gas_gas`, 171 BPM, 274 KB)
 - **ABBA - Gimme! Gimme! Gimme! (A Man After Midnight) (Astra+)** (`gimme_gimme_gimme`, 120 BPM, 423 KB)
 - **Nina Chuba - Glatteis (Astra+)** (`glatteis`, 135 BPM, 293 KB)
 - **Swedish House Mafia, Lykke Li - Happiness Is So Sad (Astra+)** (`happiness_is_so_sad`, 134 BPM, 338 KB)
