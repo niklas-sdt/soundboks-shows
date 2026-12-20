@@ -182,6 +182,15 @@
       "bytes": 426603
     },
     {
+      "id": "radw",
+      "title": "Haftbefehl - RADW (Astra+)",
+      "bpm": 128,
+      "durationMs": 194188,
+      "file": "shows/radw.show.json",
+      "sha": "9ee5ce1a90c3a248",
+      "bytes": 287001
+    },
+    {
       "id": "ratata",
       "title": "Skrillex, Missy Elliott, Mr. Oizo - RATATA (Astra+)",
       "bpm": 124,
