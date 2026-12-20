@@ -110,6 +110,15 @@
       "bytes": 249771
     },
     {
+      "id": "feel_good_inc",
+      "title": "Gorillaz - Feel Good Inc. (Astra+)",
+      "bpm": 92.29,
+      "durationMs": 222076,
+      "file": "shows/feel_good_inc.show.json",
+      "sha": "841d85bf3bfa54e0",
+      "bytes": 330411
+    },
+    {
       "id": "fein",
       "title": "Travis Scott, Playboi Carti - FE!N (Astra+)",
       "bpm": 148,
