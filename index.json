@@ -236,6 +236,15 @@
       "bytes": 361661
     },
     {
+      "id": "tik_tok",
+      "title": "Kesha - TiK ToK (Astra+)",
+      "bpm": 120,
+      "durationMs": 199692,
+      "file": "shows/tik_tok.show.json",
+      "sha": "b355234968937d54",
+      "bytes": 302333
+    },
+    {
       "id": "trippin",
       "title": "BUNT., Mapei - TRIPPIN (Astra+)",
       "bpm": 175,

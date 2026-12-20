@@ -29,6 +29,7 @@ Pre-choreographed 40 Hz `SL_DIRECT` lightshow bundles auto-synced by the Soundbo
 - **LMFAO - Sexy and I Know It (Astra+)** (`sexy_and_i_know_it`, 130 BPM, 291 KB)
 - **Peter Gabriel - Sledgehammer (Astra+)** (`sledgehammer`, 96.5276 BPM, 456 KB)
 - **Armin van Buuren - This Is A Test (Astra+)** (`this_is_a_test`, 130 BPM, 353 KB)
+- **Kesha - TiK ToK (Astra+)** (`tik_tok`, 120 BPM, 295 KB)
 - **BUNT., Mapei - TRIPPIN (Astra+)** (`trippin`, 175 BPM, 301 KB)
 - **Fred again.. & SHM - Turn On The Lights again.. (Astra+)** (`turn_on_the_lights`, 132 BPM, 396 KB)
 - **Full Tac, Lil Mariko - Where's My Juul?? (feat. Lil Mariko) (Astra+)** (`where_s_my_juul_feat_lil_mariko`, 128 BPM, 170 KB)
