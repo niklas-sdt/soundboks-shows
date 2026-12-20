@@ -173,6 +173,15 @@
       "bytes": 482973
     },
     {
+      "id": "it_s_late",
+      "title": "Queen - It's Late (Astra+)",
+      "bpm": 184.57,
+      "durationMs": 387123,
+      "file": "shows/it_s_late.show.json",
+      "sha": "62b70aa299eb5257",
+      "bytes": 572247
+    },
+    {
       "id": "lecon",
       "title": "Lavern, Francis Lai - La le\u00e7on particuli\u00e8re (Astra+)",
       "bpm": 126,
