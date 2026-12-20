@@ -254,6 +254,15 @@
       "bytes": 339337
     },
     {
+      "id": "schreien_turbo_remix",
+      "title": "Paula Carolina, Marti Fischer - Schreien! - Turbo Remix (Astra+)",
+      "bpm": 182,
+      "durationMs": 165280,
+      "file": "shows/schreien_turbo_remix.show.json",
+      "sha": "b6f493163b43f8f8",
+      "bytes": 246828
+    },
+    {
       "id": "sexy_and_i_know_it",
       "title": "LMFAO - Sexy and I Know It (Astra+)",
       "bpm": 130,

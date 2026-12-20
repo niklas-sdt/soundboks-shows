@@ -31,6 +31,7 @@ Pre-choreographed 40 Hz `SL_DIRECT` lightshow bundles auto-synced by the Soundbo
 - **Haftbefehl - RADW (Astra+)** (`radw`, 128 BPM, 280 KB)
 - **Skrillex, Missy Elliott, Mr. Oizo - RATATA (Astra+)** (`ratata`, 124 BPM, 189 KB)
 - **Capital Cities - Safe and Sound (Astra+)** (`safe_and_sound`, 117.982267 BPM, 331 KB)
+- **Paula Carolina, Marti Fischer - Schreien! - Turbo Remix (Astra+)** (`schreien_turbo_remix`, 182 BPM, 241 KB)
 - **LMFAO - Sexy and I Know It (Astra+)** (`sexy_and_i_know_it`, 130 BPM, 291 KB)
 - **Peter Gabriel - Sledgehammer (Astra+)** (`sledgehammer`, 96.5276 BPM, 456 KB)
 - **GENER8ION, Yung Lean - STORM II (Astra+)** (`storm_ii`, 137 BPM, 259 KB)
