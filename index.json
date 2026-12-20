@@ -164,6 +164,15 @@
       "bytes": 240654
     },
     {
+      "id": "levels_radio_edit",
+      "title": "Avicii - Levels - Radio Edit (Astra+)",
+      "bpm": 126,
+      "durationMs": 198252,
+      "file": "shows/levels_radio_edit.show.json",
+      "sha": "b003f98b41446e0a",
+      "bytes": 292478
+    },
+    {
       "id": "m_dchen_auf_dem_pferd",
       "title": "Luca-Dante Spadafora, Niklas Dee, Octavian, Peter Plate, Ulf Leo Sommer - M\u00e4dchen auf dem Pferd (Astra+)",
       "bpm": 170,
