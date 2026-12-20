@@ -146,6 +146,15 @@
       "bytes": 433091
     },
     {
+      "id": "glatteis",
+      "title": "Nina Chuba - Glatteis (Astra+)",
+      "bpm": 135,
+      "durationMs": 203221,
+      "file": "shows/glatteis.show.json",
+      "sha": "cdbe8f7dc6d221d3",
+      "bytes": 299625
+    },
+    {
       "id": "happiness_is_so_sad",
       "title": "Swedish House Mafia, Lykke Li - Happiness Is So Sad (Astra+)",
       "bpm": 134,
