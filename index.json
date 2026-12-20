@@ -245,6 +245,15 @@
       "bytes": 466564
     },
     {
+      "id": "the_less_i_know_the_better",
+      "title": "Tame Impala - The Less I Know The Better (Astra+)",
+      "bpm": 117,
+      "durationMs": 217362,
+      "file": "shows/the_less_i_know_the_better.show.json",
+      "sha": "27b175481338f579",
+      "bytes": 320246
+    },
+    {
       "id": "this_is_a_test",
       "title": "Armin van Buuren - This Is A Test (Astra+)",
       "bpm": 130,

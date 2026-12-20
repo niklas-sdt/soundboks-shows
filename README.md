@@ -30,6 +30,7 @@ Pre-choreographed 40 Hz `SL_DIRECT` lightshow bundles auto-synced by the Soundbo
 - **Capital Cities - Safe and Sound (Astra+)** (`safe_and_sound`, 117.982267 BPM, 331 KB)
 - **LMFAO - Sexy and I Know It (Astra+)** (`sexy_and_i_know_it`, 130 BPM, 291 KB)
 - **Peter Gabriel - Sledgehammer (Astra+)** (`sledgehammer`, 96.5276 BPM, 456 KB)
+- **Tame Impala - The Less I Know The Better (Astra+)** (`the_less_i_know_the_better`, 117 BPM, 313 KB)
 - **Armin van Buuren - This Is A Test (Astra+)** (`this_is_a_test`, 130 BPM, 353 KB)
 - **Kesha - TiK ToK (Astra+)** (`tik_tok`, 120 BPM, 295 KB)
 - **Pink Floyd - Time (Astra+)** (`time`, 66.66667 BPM, 620 KB)
