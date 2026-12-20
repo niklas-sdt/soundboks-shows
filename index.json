@@ -227,6 +227,15 @@
       "bytes": 426603
     },
     {
+      "id": "pedro",
+      "title": "Jaxomy, Agatino Romero, Raffaella Carr\u00e0 - Pedro (Astra+)",
+      "bpm": 151,
+      "durationMs": 144451,
+      "file": "shows/pedro.show.json",
+      "sha": "247d19290ed965f5",
+      "bytes": 214650
+    },
+    {
       "id": "radw",
       "title": "Haftbefehl - RADW (Astra+)",
       "bpm": 128,
