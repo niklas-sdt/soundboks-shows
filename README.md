@@ -20,6 +20,7 @@ Pre-choreographed 40 Hz `SL_DIRECT` lightshow bundles auto-synced by the Soundbo
 - **ABBA - Gimme! Gimme! Gimme! (A Man After Midnight) (Astra+)** (`gimme_gimme_gimme`, 120 BPM, 423 KB)
 - **Swedish House Mafia, Lykke Li - Happiness Is So Sad (Astra+)** (`happiness_is_so_sad`, 134 BPM, 338 KB)
 - **Swedish House Mafia, Constance Power - Heaven Takes You Home (feat. Connie Constance) (Astra+)** (`heaven_takes_you_home`, 125 BPM, 312 KB)
+- **Angeldrive Studios - Hellfire's Burning (Astra+)** (`hellfire_s_burning`, 88 BPM, 472 KB)
 - **Lavern, Francis Lai - La leçon particulière (Astra+)** (`lecon`, 126 BPM, 235 KB)
 - **Avicii - Levels - Radio Edit (Astra+)** (`levels_radio_edit`, 126 BPM, 286 KB)
 - **Luca-Dante Spadafora, Niklas Dee, Octavian, Peter Plate, Ulf Leo Sommer - Mädchen auf dem Pferd (Astra+)** (`m_dchen_auf_dem_pferd`, 170 BPM, 232 KB)

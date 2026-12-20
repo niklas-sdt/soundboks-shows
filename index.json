@@ -155,6 +155,15 @@
       "bytes": 319191
     },
     {
+      "id": "hellfire_s_burning",
+      "title": "Angeldrive Studios - Hellfire's Burning (Astra+)",
+      "bpm": 88,
+      "durationMs": 330002,
+      "file": "shows/hellfire_s_burning.show.json",
+      "sha": "0c9a1c30ba94f76b",
+      "bytes": 482973
+    },
+    {
       "id": "lecon",
       "title": "Lavern, Francis Lai - La le\u00e7on particuli\u00e8re (Astra+)",
       "bpm": 126,
