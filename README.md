@@ -51,4 +51,5 @@ Pre-choreographed 40 Hz `SL_DIRECT` lightshow bundles auto-synced by the Soundbo
 - **Rihanna, Calvin Harris - We Found Love (Astra+)** (`we_found_love`, 129.2 BPM, 281 KB)
 - **Full Tac, Lil Mariko - Where's My Juul?? (feat. Lil Mariko) (Astra+)** (`where_s_my_juul_feat_lil_mariko`, 128 BPM, 170 KB)
 - **Ikkimel - WHO'S THAT (Astra+)** (`who_s_that`, 156 BPM, 207 KB)
+- **Nina Chuba - Wildberry Lillet (Astra+)** (`wildberry_lillet`, 70 BPM, 206 KB)
 - **Daniel Leggs - Yesterday (Astra+)** (`yesterday`, 127.5 BPM, 223 KB)

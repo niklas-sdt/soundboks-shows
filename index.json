@@ -434,6 +434,15 @@
       "bytes": 212228
     },
     {
+      "id": "wildberry_lillet",
+      "title": "Nina Chuba - Wildberry Lillet (Astra+)",
+      "bpm": 70,
+      "durationMs": 132005,
+      "file": "shows/wildberry_lillet.show.json",
+      "sha": "69c8806232bd401f",
+      "bytes": 210689
+    },
+    {
       "id": "yesterday",
       "title": "Daniel Leggs - Yesterday (Astra+)",
       "bpm": 127.5,
