@@ -56,6 +56,15 @@
       "bytes": 238283
     },
     {
+      "id": "cold_heart_pnau_remix",
+      "title": "Elton John, Dua Lipa, PNAU - Cold Heart - PNAU Remix (Astra+)",
+      "bpm": 116,
+      "durationMs": 202966,
+      "file": "shows/cold_heart_pnau_remix.show.json",
+      "sha": "fd45a6395a182f0d",
+      "bytes": 298960
+    },
+    {
       "id": "come_on_eileen",
       "title": "Dexys Midnight Runners - Come On Eileen (Astra+)",
       "bpm": 105.76,

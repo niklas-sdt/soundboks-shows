@@ -9,6 +9,7 @@ Pre-choreographed 40 Hz `SL_DIRECT` lightshow bundles auto-synced by the Soundbo
 - **Murray Head - One Night in Bangkok (Astra+)** (`bangkok`, 108.679311 BPM, 345 KB)
 - **Justin Bieber, Nicki Minaj - Beauty and a Beat (Astra+)** (`beauty_and_a_beat`, 128 BPM, 334 KB)
 - **BUNT., Nate Traveller - Clouds (Astra+)** (`clouds`, 130 BPM, 233 KB)
+- **Elton John, Dua Lipa, PNAU - Cold Heart - PNAU Remix (Astra+)** (`cold_heart_pnau_remix`, 116 BPM, 292 KB)
 - **Dexys Midnight Runners - Come On Eileen (Astra+)** (`come_on_eileen`, 105.76 BPM, 417 KB)
 - **Anna Kendrick - Cups (When I'm Gone) (Astra+)** (`cups_when_i_m_gone`, 130 BPM, 189 KB)
 - **Valy - Delbar (Astra+)** (`delbar`, 140 BPM, 338 KB)
