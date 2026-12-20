@@ -358,8 +358,17 @@
       "bpm": 132,
       "durationMs": 267968,
       "file": "shows/turn_on_the_lights.show.json",
-      "sha": "afb4d5f51498f0b8",
-      "bytes": 405997
+      "sha": "dda350e05b1846bd",
+      "bytes": 406140
+    },
+    {
+      "id": "we_found_love",
+      "title": "Rihanna, Calvin Harris - We Found Love (Astra+)",
+      "bpm": 129.2,
+      "durationMs": 194003,
+      "file": "shows/we_found_love.show.json",
+      "sha": "3ce6bf99bca48bb6",
+      "bytes": 288190
     },
     {
       "id": "where_s_my_juul_feat_lil_mariko",
