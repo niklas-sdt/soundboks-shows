@@ -236,6 +236,15 @@
       "bytes": 426603
     },
     {
+      "id": "panzerknacker_wav",
+      "title": "LENNSKO - panzerknacker.wav (Astra+)",
+      "bpm": 165,
+      "durationMs": 156410,
+      "file": "shows/panzerknacker_wav.show.json",
+      "sha": "2a9e10cab6bc81ce",
+      "bytes": 247455
+    },
+    {
       "id": "pedro",
       "title": "Jaxomy, Agatino Romero, Raffaella Carr\u00e0 - Pedro (Astra+)",
       "bpm": 151,

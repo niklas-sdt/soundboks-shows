@@ -29,6 +29,7 @@ Pre-choreographed 40 Hz `SL_DIRECT` lightshow bundles auto-synced by the Soundbo
 - **The Killers - Mr. Brightside (Astra+)** (`mr_brightside`, 148 BPM, 328 KB)
 - **So Juice, Fantasm - On Fire (Astra+)** (`on_fire`, 160 BPM, 217 KB)
 - **Jennifer Lopez, Pitbull - On The Floor (Astra+)** (`on_the_floor`, 130 BPM, 417 KB)
+- **LENNSKO - panzerknacker.wav (Astra+)** (`panzerknacker_wav`, 165 BPM, 242 KB)
 - **Jaxomy, Agatino Romero, Raffaella Carrà - Pedro (Astra+)** (`pedro`, 151 BPM, 210 KB)
 - **Haftbefehl - RADW (Astra+)** (`radw`, 128 BPM, 280 KB)
 - **Skrillex, Missy Elliott, Mr. Oizo - RATATA (Astra+)** (`ratata`, 124 BPM, 189 KB)
