@@ -110,6 +110,15 @@
       "bytes": 249771
     },
     {
+      "id": "fein",
+      "title": "Travis Scott, Playboi Carti - FE!N (Astra+)",
+      "bpm": 148,
+      "durationMs": 193260,
+      "file": "shows/fein.show.json",
+      "sha": "005dae3cf3990f06",
+      "bytes": 287817
+    },
+    {
       "id": "gimme_gimme_gimme",
       "title": "ABBA - Gimme! Gimme! Gimme! (A Man After Midnight) (Astra+)",
       "bpm": 120,
