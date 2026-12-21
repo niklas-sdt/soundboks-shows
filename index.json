@@ -272,6 +272,15 @@
       "bytes": 426603
     },
     {
+      "id": "only_girl_in_the_world",
+      "title": "Rihanna - Only Girl (In The World) (Astra+)",
+      "bpm": 126,
+      "durationMs": 235520,
+      "file": "shows/only_girl_in_the_world.show.json",
+      "sha": "ec320ae277be717a",
+      "bytes": 345512
+    },
+    {
       "id": "panzerknacker_wav",
       "title": "LENNSKO - panzerknacker.wav (Astra+)",
       "bpm": 165,
