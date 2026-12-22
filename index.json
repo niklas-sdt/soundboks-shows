@@ -92,6 +92,15 @@
       "bytes": 193687
     },
     {
+      "id": "dance_with_somebody_radio_version",
+      "title": "Mando Diao - Dance with Somebody - Radio Version (Astra+)",
+      "bpm": 150,
+      "durationMs": 241186,
+      "file": "shows/dance_with_somebody_radio_version.show.json",
+      "sha": "fa15d868665502b1",
+      "bytes": 356811
+    },
+    {
       "id": "delbar",
       "title": "Valy - Delbar (Astra+)",
       "bpm": 140,
