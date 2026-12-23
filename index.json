@@ -218,6 +218,15 @@
       "bytes": 572247
     },
     {
+      "id": "kummer",
+      "title": "Bei dir - Kummer (Astra+)",
+      "bpm": 152.0,
+      "durationMs": 268051,
+      "file": "shows/kummer.show.json",
+      "sha": "0323faecea7b889d",
+      "bytes": 418291
+    },
+    {
       "id": "lecon",
       "title": "Lavern, Francis Lai - La le\u00e7on particuli\u00e8re (Astra+)",
       "bpm": 126,
