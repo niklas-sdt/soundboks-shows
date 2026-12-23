@@ -26,6 +26,7 @@ Pre-choreographed 40 Hz `SL_DIRECT` lightshow bundles auto-synced by the Soundbo
 - **Swedish House Mafia, Lykke Li - Happiness Is So Sad (Astra+)** (`happiness_is_so_sad`, 134 BPM, 338 KB)
 - **Swedish House Mafia, Constance Power - Heaven Takes You Home (feat. Connie Constance) (Astra+)** (`heaven_takes_you_home`, 125 BPM, 312 KB)
 - **Angeldrive Studios - Hellfire's Burning (Astra+)** (`hellfire_s_burning`, 88 BPM, 472 KB)
+- **Ich glaub ich lieb dich ich lieb dich nicht (Astra+)** (`ich_glaub_ich_lieb_dich_ich_lieb_dich_ni`, 100.30929 BPM, 321 KB)
 - **Queen - It's Late (Astra+)** (`it_s_late`, 184.57 BPM, 559 KB)
 - **Bei dir - Kummer (Astra+)** (`kummer`, 152.0 BPM, 408 KB)
 - **Lavern, Francis Lai - La leçon particulière (Astra+)** (`lecon`, 126 BPM, 235 KB)

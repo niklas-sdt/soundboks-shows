@@ -209,6 +209,15 @@
       "bytes": 482973
     },
     {
+      "id": "ich_glaub_ich_lieb_dich_ich_lieb_dich_ni",
+      "title": "Ich glaub ich lieb dich ich lieb dich nicht (Astra+)",
+      "bpm": 100.30929,
+      "durationMs": 220520,
+      "file": "shows/ich_glaub_ich_lieb_dich_ich_lieb_dich_ni.show.json",
+      "sha": "eb3195b2f7524eb3",
+      "bytes": 328700
+    },
+    {
       "id": "it_s_late",
       "title": "Queen - It's Late (Astra+)",
       "bpm": 184.57,
