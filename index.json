@@ -461,6 +461,15 @@
       "bytes": 265377
     },
     {
+      "id": "tau_mich_auf",
+      "title": "Tau mich auf (Astra+)",
+      "bpm": 125.0,
+      "durationMs": 110945,
+      "file": "shows/tau_mich_auf.show.json",
+      "sha": "3f2d40a7c59a8c60",
+      "bytes": 167681
+    },
+    {
       "id": "the_less_i_know_the_better",
       "title": "Tame Impala - The Less I Know The Better (Astra+)",
       "bpm": 117,

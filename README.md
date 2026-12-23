@@ -54,6 +54,7 @@ Pre-choreographed 40 Hz `SL_DIRECT` lightshow bundles auto-synced by the Soundbo
 - **Shooting Star Bag Rider (Astra+)** (`shooting_star_bag_rider`, 125 BPM, 327 KB)
 - **Peter Gabriel - Sledgehammer (Astra+)** (`sledgehammer`, 96.5276 BPM, 456 KB)
 - **GENER8ION, Yung Lean - STORM II (Astra+)** (`storm_ii`, 137 BPM, 259 KB)
+- **Tau mich auf (Astra+)** (`tau_mich_auf`, 125.0 BPM, 164 KB)
 - **Tame Impala - The Less I Know The Better (Astra+)** (`the_less_i_know_the_better`, 117 BPM, 313 KB)
 - **Armin van Buuren - This Is A Test (Astra+)** (`this_is_a_test`, 130 BPM, 353 KB)
 - **Kesha - TiK ToK (Astra+)** (`tik_tok`, 120 BPM, 295 KB)
