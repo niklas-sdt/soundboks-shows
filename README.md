@@ -13,6 +13,7 @@ Pre-choreographed 40 Hz `SL_DIRECT` lightshow bundles auto-synced by the Soundbo
 - **Elton John, Dua Lipa, PNAU - Cold Heart - PNAU Remix (Astra+)** (`cold_heart_pnau_remix`, 116 BPM, 292 KB)
 - **Dexys Midnight Runners - Come On Eileen (Astra+)** (`come_on_eileen`, 105.76 BPM, 417 KB)
 - **Cono Puri (Astra+)** (`cono_puri`, 100 BPM, 253 KB)
+- **John Summit, Inéz - crystallized (feat. Inéz) (Astra+)** (`crystallized_feat_in_z`, 128 BPM, 313 KB)
 - **Anna Kendrick - Cups (When I'm Gone) (Astra+)** (`cups_when_i_m_gone`, 130 BPM, 189 KB)
 - **Mando Diao - Dance with Somebody - Radio Version (Astra+)** (`dance_with_somebody_radio_version`, 150 BPM, 348 KB)
 - **Sexy Bitch - David Guetta (Astra+)** (`david_guetta`, 130 BPM, 283 KB)
