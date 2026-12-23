@@ -272,6 +272,15 @@
       "bytes": 237905
     },
     {
+      "id": "mambo_number_5",
+      "title": "Mambo Number 5 (Astra+)",
+      "bpm": 174.08264089813747,
+      "durationMs": 219080,
+      "file": "shows/mambo_number_5.show.json",
+      "sha": "3f15ce79959d3d00",
+      "bytes": 325309
+    },
+    {
       "id": "maneater",
       "title": "Nelly Furtado - Maneater (Astra+)",
       "bpm": 132.8,
