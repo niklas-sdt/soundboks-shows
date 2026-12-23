@@ -14,6 +14,7 @@ Pre-choreographed 40 Hz `SL_DIRECT` lightshow bundles auto-synced by the Soundbo
 - **Dexys Midnight Runners - Come On Eileen (Astra+)** (`come_on_eileen`, 105.76 BPM, 417 KB)
 - **Anna Kendrick - Cups (When I'm Gone) (Astra+)** (`cups_when_i_m_gone`, 130 BPM, 189 KB)
 - **Mando Diao - Dance with Somebody - Radio Version (Astra+)** (`dance_with_somebody_radio_version`, 150 BPM, 348 KB)
+- **Sexy Bitch - David Guetta (Astra+)** (`david_guetta`, 130 BPM, 283 KB)
 - **Valy - Delbar (Astra+)** (`delbar`, 140 BPM, 338 KB)
 - **Ian Asher, Olly Alexander - Desire (Astra+)** (`desire`, 138 BPM, 235 KB)
 - **Kendrick Lamar - DNA. (Astra+)** (`dna`, 140 BPM, 293 KB)

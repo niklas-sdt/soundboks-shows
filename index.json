@@ -101,6 +101,15 @@
       "bytes": 356811
     },
     {
+      "id": "david_guetta",
+      "title": "Sexy Bitch - David Guetta (Astra+)",
+      "bpm": 130,
+      "durationMs": 196162,
+      "file": "shows/david_guetta.show.json",
+      "sha": "8938b27ce7d2a8cf",
+      "bytes": 289313
+    },
+    {
       "id": "delbar",
       "title": "Valy - Delbar (Astra+)",
       "bpm": 140,
