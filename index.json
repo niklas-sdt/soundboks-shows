@@ -425,6 +425,15 @@
       "bytes": 297685
     },
     {
+      "id": "shooting_star_bag_rider",
+      "title": "Shooting Star Bag Rider (Astra+)",
+      "bpm": 125,
+      "durationMs": 227032,
+      "file": "shows/shooting_star_bag_rider.show.json",
+      "sha": "fd2b4dbe3db68fe6",
+      "bytes": 335162
+    },
+    {
       "id": "sledgehammer",
       "title": "Peter Gabriel - Sledgehammer (Astra+)",
       "bpm": 96.5276,

@@ -50,6 +50,7 @@ Pre-choreographed 40 Hz `SL_DIRECT` lightshow bundles auto-synced by the Soundbo
 - **Capital Cities - Safe and Sound (Astra+)** (`safe_and_sound`, 117.982267 BPM, 331 KB)
 - **Paula Carolina, Marti Fischer - Schreien! - Turbo Remix (Astra+)** (`schreien_turbo_remix`, 182 BPM, 241 KB)
 - **LMFAO - Sexy and I Know It (Astra+)** (`sexy_and_i_know_it`, 130 BPM, 291 KB)
+- **Shooting Star Bag Rider (Astra+)** (`shooting_star_bag_rider`, 125 BPM, 327 KB)
 - **Peter Gabriel - Sledgehammer (Astra+)** (`sledgehammer`, 96.5276 BPM, 456 KB)
 - **GENER8ION, Yung Lean - STORM II (Astra+)** (`storm_ii`, 137 BPM, 259 KB)
 - **Tame Impala - The Less I Know The Better (Astra+)** (`the_less_i_know_the_better`, 117 BPM, 313 KB)
