@@ -344,6 +344,15 @@
       "bytes": 193640
     },
     {
+      "id": "rock_that_body",
+      "title": "Rock that body (Astra+)",
+      "bpm": 125,
+      "durationMs": 268098,
+      "file": "shows/rock_that_body.show.json",
+      "sha": "e06add2d2fff5986",
+      "bytes": 396351
+    },
+    {
       "id": "s_m",
       "title": "Rihanna - S&M (Astra+)",
       "bpm": 128,
