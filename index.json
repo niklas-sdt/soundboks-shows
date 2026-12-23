@@ -83,6 +83,15 @@
       "bytes": 427008
     },
     {
+      "id": "cono_puri",
+      "title": "Cono Puri (Astra+)",
+      "bpm": 100,
+      "durationMs": 174020,
+      "file": "shows/cono_puri.show.json",
+      "sha": "6749ffdb03608180",
+      "bytes": 259003
+    },
+    {
       "id": "cups_when_i_m_gone",
       "title": "Anna Kendrick - Cups (When I'm Gone) (Astra+)",
       "bpm": 130,
