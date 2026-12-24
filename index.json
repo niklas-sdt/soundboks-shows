@@ -308,6 +308,15 @@
       "bytes": 572247
     },
     {
+      "id": "jingle_bell_rock",
+      "title": "Bobby Helms - Jingle Bell Rock (Astra+)",
+      "bpm": 117.45,
+      "durationMs": 133432,
+      "file": "shows/jingle_bell_rock.show.json",
+      "sha": "751d91501b2da6db",
+      "bytes": 201785
+    },
+    {
       "id": "kummer",
       "title": "Bei dir - Kummer (Astra+)",
       "bpm": 152.0,
