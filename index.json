@@ -956,6 +956,15 @@
       "bytes": 210689
     },
     {
+      "id": "winter_wonderland",
+      "title": "Tony Bennett - Winter Wonderland (Astra+)",
+      "bpm": 117.45,
+      "durationMs": 135465,
+      "file": "shows/winter_wonderland.show.json",
+      "sha": "9994d88dde09a4b7",
+      "bytes": 211333
+    },
+    {
       "id": "wonderful_christmastime",
       "title": "Paul McCartney - Wonderful Christmastime (Astra+)",
       "bpm": 94.166,
