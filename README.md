@@ -43,6 +43,7 @@ Pre-choreographed 40 Hz `SL_DIRECT` lightshow bundles auto-synced by the Soundbo
 - **Nina Chuba - Glatteis (Astra+)** (`glatteis`, 135 BPM, 293 KB)
 - **Swedish House Mafia, Lykke Li - Happiness Is So Sad (Astra+)** (`happiness_is_so_sad`, 134 BPM, 338 KB)
 - **John Lennon - Happy Xmas (War Is Over) (Astra+)** (`happy_xmas_war_is_over`, 143.55 BPM, 307 KB)
+- **Frank Sinatra - Have Yourself a Merry Little Christmas (Astra+)** (`have_yourself_a_merry_little_christmas`, 143.55 BPM, 303 KB)
 - **Swedish House Mafia, Constance Power - Heaven Takes You Home (feat. Connie Constance) (Astra+)** (`heaven_takes_you_home`, 125 BPM, 312 KB)
 - **Angeldrive Studios - Hellfire's Burning (Astra+)** (`hellfire_s_burning`, 88 BPM, 472 KB)
 - **Wizzard - I Wish It Could Be Christmas Everyday (Astra+)** (`i_wish_it_could_be_christmas_everyday`, 136.0 BPM, 417 KB)
