@@ -191,6 +191,15 @@
       "bytes": 299754
     },
     {
+      "id": "do_they_know_it_s_christmas",
+      "title": "Band Aid - Do They Know It's Christmas? (Astra+)",
+      "bpm": 117.45,
+      "durationMs": 222610,
+      "file": "shows/do_they_know_it_s_christmas.show.json",
+      "sha": "00333390d2b13fa7",
+      "bytes": 329594
+    },
+    {
       "id": "europapa",
       "title": "Joost - Europapa (Astra+)",
       "bpm": 160,
