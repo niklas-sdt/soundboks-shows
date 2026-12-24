@@ -102,12 +102,12 @@
     },
     {
       "id": "crystallized_subtronics_remix",
-      "title": "John Summit, Subtronics, In\u00e9z - crystallized (feat. In\u00e9z) - Subtronics Remix (Astra+)",
+      "title": "John Summit, Subtronics, In\u00e9z - crystallized (feat. In\u00e9z) - Subtronics Remix (Christmas Tree Showcase)",
       "bpm": 135,
       "durationMs": 215156,
       "file": "shows/crystallized_subtronics_remix.show.json",
-      "sha": "d080a1dfb2c28caf",
-      "bytes": 317015
+      "sha": "572b1103da21f709",
+      "bytes": 324666
     },
     {
       "id": "cups_when_i_m_gone",
@@ -324,6 +324,15 @@
       "file": "shows/meet_me_halfway.show.json",
       "sha": "48794f9dc06f6952",
       "bytes": 419676
+    },
+    {
+      "id": "money_in_the_grave_x_last_christmas",
+      "title": "Dorthy Kosmicki - Money In The Grave x Last Christmas (Astra+)",
+      "bpm": 99.38,
+      "durationMs": 176666,
+      "file": "shows/money_in_the_grave_x_last_christmas.show.json",
+      "sha": "0249db62cea2d808",
+      "bytes": 265072
     },
     {
       "id": "mr_brightside",
