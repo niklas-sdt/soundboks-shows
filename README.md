@@ -119,6 +119,7 @@ Pre-choreographed 40 Hz `SL_DIRECT` lightshow bundles auto-synced by the Soundbo
 - **Bing Crosby - White Christmas (Astra+)** (`white_christmas`, 95.7 BPM, 267 KB)
 - **Ikkimel - WHO'S THAT (Astra+)** (`who_s_that`, 156 BPM, 207 KB)
 - **Nina Chuba - Wildberry Lillet (Astra+)** (`wildberry_lillet`, 70 BPM, 206 KB)
+- **Ariana Grande - Winter Things (Astra+)** (`winter_things`, 152.0 BPM, 243 KB)
 - **Tony Bennett - Winter Wonderland (Astra+)** (`winter_wonderland`, 117.45 BPM, 206 KB)
 - **Paul McCartney - Wonderful Christmastime (Astra+)** (`wonderful_christmastime`, 94.166 BPM, 378 KB)
 - **Melanie Thornton - Wonderful Dream (Holidays Are Coming) (Astra+)** (`wonderful_dream_holidays_are_coming`, 150 BPM, 332 KB)

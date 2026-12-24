@@ -1046,6 +1046,15 @@
       "bytes": 210689
     },
     {
+      "id": "winter_things",
+      "title": "Ariana Grande - Winter Things (Astra+)",
+      "bpm": 152.0,
+      "durationMs": 159080,
+      "file": "shows/winter_things.show.json",
+      "sha": "398af1967beec15e",
+      "bytes": 248899
+    },
+    {
       "id": "winter_wonderland",
       "title": "Tony Bennett - Winter Wonderland (Astra+)",
       "bpm": 117.45,
