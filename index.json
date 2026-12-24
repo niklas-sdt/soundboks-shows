@@ -560,6 +560,15 @@
       "bytes": 325309
     },
     {
+      "id": "man_with_the_bag",
+      "title": "Jessie J - Man with the Bag (Astra+)",
+      "bpm": 143.55,
+      "durationMs": 163654,
+      "file": "shows/man_with_the_bag.show.json",
+      "sha": "af541428a5b4c6d4",
+      "bytes": 242496
+    },
+    {
       "id": "maneater",
       "title": "Nelly Furtado - Maneater (Astra+)",
       "bpm": 132.8,
