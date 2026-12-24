@@ -47,6 +47,15 @@
       "bytes": 341748
     },
     {
+      "id": "christmas_lights_coldplay",
+      "title": "Christmas Lights Coldplay (Astra+)",
+      "bpm": 129.2,
+      "durationMs": 242625,
+      "file": "shows/christmas_lights_coldplay.show.json",
+      "sha": "4494bc2cdd279603",
+      "bytes": 368562
+    },
+    {
       "id": "clouds",
       "title": "BUNT., Nate Traveller - Clouds (Astra+)",
       "bpm": 130,
