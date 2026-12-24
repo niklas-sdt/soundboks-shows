@@ -389,6 +389,15 @@
       "bytes": 419676
     },
     {
+      "id": "merry_christmas_everyone",
+      "title": "Shakin' Stevens - Merry Christmas Everyone (Astra+)",
+      "bpm": 103.36,
+      "durationMs": 221774,
+      "file": "shows/merry_christmas_everyone.show.json",
+      "sha": "0b218a95e9e5d6be",
+      "bytes": 334116
+    },
+    {
       "id": "money_in_the_grave_x_last_christmas",
       "title": "Dorthy Kosmicki - Money In The Grave x Last Christmas (Astra+)",
       "bpm": 99.38,
