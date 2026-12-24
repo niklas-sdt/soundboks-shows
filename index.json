@@ -704,6 +704,15 @@
       "bytes": 195562
     },
     {
+      "id": "rudolph_the_red_nosed_reindeer",
+      "title": "Gene Autry - Rudolph the Red-Nosed Reindeer (Astra+)",
+      "bpm": 143.55,
+      "durationMs": 188314,
+      "file": "shows/rudolph_the_red_nosed_reindeer.show.json",
+      "sha": "02e68747c4231e6b",
+      "bytes": 282616
+    },
+    {
       "id": "run_rudolph_run",
       "title": "Chuck Berry - Run Rudolph Run (Astra+)",
       "bpm": 152.0,

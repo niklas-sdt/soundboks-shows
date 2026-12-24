@@ -81,6 +81,7 @@ Pre-choreographed 40 Hz `SL_DIRECT` lightshow bundles auto-synced by the Soundbo
 - **Skrillex, Missy Elliott, Mr. Oizo - RATATA (Astra+)** (`ratata`, 124 BPM, 189 KB)
 - **Rock that body (Astra+)** (`rock_that_body`, 125 BPM, 387 KB)
 - **Brenda Lee - Rockin' Around the Christmas Tree (Astra+)** (`rockin_around_the_christmas_tree`, 143.55 BPM, 191 KB)
+- **Gene Autry - Rudolph the Red-Nosed Reindeer (Astra+)** (`rudolph_the_red_nosed_reindeer`, 143.55 BPM, 276 KB)
 - **Chuck Berry - Run Rudolph Run (Astra+)** (`run_rudolph_run`, 152.0 BPM, 245 KB)
 - **Rihanna - S&M (Astra+)** (`s_m`, 128 BPM, 350 KB)
 - **Capital Cities - Safe and Sound (Astra+)** (`safe_and_sound`, 117.982267 BPM, 331 KB)
