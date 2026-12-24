@@ -695,6 +695,15 @@
       "bytes": 339337
     },
     {
+      "id": "santa_baby",
+      "title": "Eartha Kitt - Santa Baby (Astra+)",
+      "bpm": 83.35,
+      "durationMs": 207656,
+      "file": "shows/santa_baby.show.json",
+      "sha": "20e69e460e9dba13",
+      "bytes": 319507
+    },
+    {
       "id": "santa_claus_is_coming_to_town",
       "title": "The Jackson 5 - Santa Claus Is Coming to Town (Astra+)",
       "bpm": 143.55,

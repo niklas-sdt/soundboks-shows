@@ -80,6 +80,7 @@ Pre-choreographed 40 Hz `SL_DIRECT` lightshow bundles auto-synced by the Soundbo
 - **Chuck Berry - Run Rudolph Run (Astra+)** (`run_rudolph_run`, 152.0 BPM, 245 KB)
 - **Rihanna - S&M (Astra+)** (`s_m`, 128 BPM, 350 KB)
 - **Capital Cities - Safe and Sound (Astra+)** (`safe_and_sound`, 117.982267 BPM, 331 KB)
+- **Eartha Kitt - Santa Baby (Astra+)** (`santa_baby`, 83.35 BPM, 312 KB)
 - **The Jackson 5 - Santa Claus Is Coming to Town (Astra+)** (`santa_claus_is_coming_to_town`, 143.55 BPM, 214 KB)
 - **Ariana Grande - Santa Tell Me (Astra+)** (`santa_tell_me`, 96 BPM, 330 KB)
 - **Paula Carolina, Marti Fischer - Schreien! - Turbo Remix (Astra+)** (`schreien_turbo_remix`, 182 BPM, 241 KB)
