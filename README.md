@@ -67,6 +67,7 @@ Pre-choreographed 40 Hz `SL_DIRECT` lightshow bundles auto-synced by the Soundbo
 - **The Killers - Mr. Brightside (Astra+)** (`mr_brightside`, 148 BPM, 328 KB)
 - **So Juice, Fantasm - On Fire (Astra+)** (`on_fire`, 160 BPM, 217 KB)
 - **Jennifer Lopez, Pitbull - On The Floor (Astra+)** (`on_the_floor`, 130 BPM, 417 KB)
+- **Leona Lewis - One More Sleep (Astra+)** (`one_more_sleep`, 113 BPM, 346 KB)
 - **Rihanna - Only Girl (In The World) (Astra+)** (`only_girl_in_the_world`, 126 BPM, 337 KB)
 - **LENNSKO - panzerknacker.wav (Astra+)** (`panzerknacker_wav`, 165 BPM, 242 KB)
 - **Jaxomy, Agatino Romero, Raffaella Carrà - Pedro (Astra+)** (`pedro`, 151 BPM, 210 KB)

@@ -578,6 +578,15 @@
       "bytes": 426603
     },
     {
+      "id": "one_more_sleep",
+      "title": "Leona Lewis - One More Sleep (Astra+)",
+      "bpm": 113,
+      "durationMs": 240489,
+      "file": "shows/one_more_sleep.show.json",
+      "sha": "6210ce32af5ed4f1",
+      "bytes": 354527
+    },
+    {
       "id": "only_girl_in_the_world",
       "title": "Rihanna - Only Girl (In The World) (Astra+)",
       "bpm": 126,
