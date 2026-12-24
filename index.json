@@ -425,6 +425,15 @@
       "bytes": 334116
     },
     {
+      "id": "merry_xmas_everybody",
+      "title": "Slade - Merry Xmas Everybody (Astra+)",
+      "bpm": 129.2,
+      "durationMs": 222842,
+      "file": "shows/merry_xmas_everybody.show.json",
+      "sha": "ff0055b4d7cee911",
+      "bytes": 329176
+    },
+    {
       "id": "money_in_the_grave_x_last_christmas",
       "title": "Dorthy Kosmicki - Money In The Grave x Last Christmas (Astra+)",
       "bpm": 99.38,

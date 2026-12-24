@@ -50,6 +50,7 @@ Pre-choreographed 40 Hz `SL_DIRECT` lightshow bundles auto-synced by the Soundbo
 - **Nelly Furtado - Maneater (Astra+)** (`maneater`, 132.8 BPM, 375 KB)
 - **Black Eyed Peas - Meet Me Halfway (Astra+)** (`meet_me_halfway`, 130 BPM, 410 KB)
 - **Shakin' Stevens - Merry Christmas Everyone (Astra+)** (`merry_christmas_everyone`, 103.36 BPM, 326 KB)
+- **Slade - Merry Xmas Everybody (Astra+)** (`merry_xmas_everybody`, 129.2 BPM, 321 KB)
 - **Dorthy Kosmicki - Money In The Grave x Last Christmas (Astra+)** (`money_in_the_grave_x_last_christmas`, 99.38 BPM, 259 KB)
 - **The Killers - Mr. Brightside (Astra+)** (`mr_brightside`, 148 BPM, 328 KB)
 - **So Juice, Fantasm - On Fire (Astra+)** (`on_fire`, 160 BPM, 217 KB)
