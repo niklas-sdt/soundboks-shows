@@ -11,6 +11,15 @@
       "bytes": 222485
     },
     {
+      "id": "all_i_want_for_christmas_is_you",
+      "title": "Mariah Carey - All I Want for Christmas Is You (Astra+)",
+      "bpm": 150.0375,
+      "durationMs": 241697,
+      "file": "shows/all_i_want_for_christmas_is_you.show.json",
+      "sha": "cddcbeb13a7cae80",
+      "bytes": 360574
+    },
+    {
       "id": "apple",
       "title": "horsegiirL - an apple a day (Astra+)",
       "bpm": 170,
