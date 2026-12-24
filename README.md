@@ -36,6 +36,7 @@ Pre-choreographed 40 Hz `SL_DIRECT` lightshow bundles auto-synced by the Soundbo
 - **Travis Scott, Playboi Carti - FE!N (Astra+)** (`fein`, 148 BPM, 281 KB)
 - **José Feliciano - Feliz Navidad (Astra+)** (`feliz_navidad`, 152.0 BPM, 274 KB)
 - **Another year - Finneas (Astra+)** (`finneas`, 78.3 BPM, 384 KB)
+- **The Ronettes - Frosty the Snowman (Astra+)** (`frosty_the_snowman`, 143.55 BPM, 200 KB)
 - **Goran Bregović - Gas Gas (Astra+)** (`gas_gas`, 171 BPM, 274 KB)
 - **ABBA - Gimme! Gimme! Gimme! (A Man After Midnight) (Astra+)** (`gimme_gimme_gimme`, 120 BPM, 423 KB)
 - **Nina Chuba - Glatteis (Astra+)** (`glatteis`, 135 BPM, 293 KB)

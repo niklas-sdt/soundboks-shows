@@ -299,6 +299,15 @@
       "bytes": 392782
     },
     {
+      "id": "frosty_the_snowman",
+      "title": "The Ronettes - Frosty the Snowman (Astra+)",
+      "bpm": 143.55,
+      "durationMs": 138368,
+      "file": "shows/frosty_the_snowman.show.json",
+      "sha": "06c411896d0222f8",
+      "bytes": 205114
+    },
+    {
       "id": "gas_gas",
       "title": "Goran Bregovi\u0107 - Gas Gas (Astra+)",
       "bpm": 171,
