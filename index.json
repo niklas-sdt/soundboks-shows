@@ -821,6 +821,15 @@
       "bytes": 388557
     },
     {
+      "id": "the_christmas_song",
+      "title": "Nat King Cole - The Christmas Song (Astra+)",
+      "bpm": 152.0,
+      "durationMs": 192702,
+      "file": "shows/the_christmas_song.show.json",
+      "sha": "b61212a50726f86e",
+      "bytes": 295527
+    },
+    {
       "id": "the_less_i_know_the_better",
       "title": "Tame Impala - The Less I Know The Better (Astra+)",
       "bpm": 117,
