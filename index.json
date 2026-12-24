@@ -461,6 +461,15 @@
       "bytes": 384198
     },
     {
+      "id": "mary_s_boy_child_oh_my_lord",
+      "title": "Boney M. - Mary's Boy Child / Oh My Lord (Astra+)",
+      "bpm": 112.35,
+      "durationMs": 242463,
+      "file": "shows/mary_s_boy_child_oh_my_lord.show.json",
+      "sha": "e9b38f385b3406ba",
+      "bytes": 362365
+    },
+    {
       "id": "meet_me_halfway",
       "title": "Black Eyed Peas - Meet Me Halfway (Astra+)",
       "bpm": 130,

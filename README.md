@@ -54,6 +54,7 @@ Pre-choreographed 40 Hz `SL_DIRECT` lightshow bundles auto-synced by the Soundbo
 - **Luca-Dante Spadafora, Niklas Dee, Octavian, Peter Plate, Ulf Leo Sommer - Mädchen auf dem Pferd (Astra+)** (`m_dchen_auf_dem_pferd`, 170 BPM, 232 KB)
 - **Mambo Number 5 (Astra+)** (`mambo_number_5`, 174.08264089813747 BPM, 318 KB)
 - **Nelly Furtado - Maneater (Astra+)** (`maneater`, 132.8 BPM, 375 KB)
+- **Boney M. - Mary's Boy Child / Oh My Lord (Astra+)** (`mary_s_boy_child_oh_my_lord`, 112.35 BPM, 354 KB)
 - **Black Eyed Peas - Meet Me Halfway (Astra+)** (`meet_me_halfway`, 130 BPM, 410 KB)
 - **Shakin' Stevens - Merry Christmas Everyone (Astra+)** (`merry_christmas_everyone`, 103.36 BPM, 326 KB)
 - **Slade - Merry Xmas Everybody (Astra+)** (`merry_xmas_everybody`, 129.2 BPM, 321 KB)
