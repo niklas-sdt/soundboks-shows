@@ -102,6 +102,7 @@ Pre-choreographed 40 Hz `SL_DIRECT` lightshow bundles auto-synced by the Soundbo
 - **Queen - Thank God It's Christmas (Astra+)** (`thank_god_it_s_christmas`, 71.78 BPM, 379 KB)
 - **Nat King Cole - The Christmas Song (Astra+)** (`the_christmas_song`, 152.0 BPM, 289 KB)
 - **Tame Impala - The Less I Know The Better (Astra+)** (`the_less_i_know_the_better`, 117 BPM, 313 KB)
+- **Donny Hathaway - This Christmas (Astra+)** (`this_christmas`, 92.29 BPM, 339 KB)
 - **Armin van Buuren - This Is A Test (Astra+)** (`this_is_a_test`, 130 BPM, 353 KB)
 - **Kesha - TiK ToK (Astra+)** (`tik_tok`, 120 BPM, 295 KB)
 - **Pink Floyd - Time (Astra+)** (`time`, 66.66667 BPM, 620 KB)

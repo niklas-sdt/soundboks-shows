@@ -893,6 +893,15 @@
       "bytes": 320246
     },
     {
+      "id": "this_christmas",
+      "title": "Donny Hathaway - This Christmas (Astra+)",
+      "bpm": 92.29,
+      "durationMs": 230667,
+      "file": "shows/this_christmas.show.json",
+      "sha": "7041f087458a34a7",
+      "bytes": 346985
+    },
+    {
       "id": "this_is_a_test",
       "title": "Armin van Buuren - This Is A Test (Astra+)",
       "bpm": 130,
