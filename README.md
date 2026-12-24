@@ -37,6 +37,7 @@ Pre-choreographed 40 Hz `SL_DIRECT` lightshow bundles auto-synced by the Soundbo
 - **Swedish House Mafia, Constance Power - Heaven Takes You Home (feat. Connie Constance) (Astra+)** (`heaven_takes_you_home`, 125 BPM, 312 KB)
 - **Angeldrive Studios - Hellfire's Burning (Astra+)** (`hellfire_s_burning`, 88 BPM, 472 KB)
 - **Ich glaub ich lieb dich ich lieb dich nicht (Astra+)** (`ich_glaub_ich_lieb_dich_ich_lieb_dich_ni`, 100.30929 BPM, 321 KB)
+- **Michael Bublé - It's Beginning to Look a Lot Like Christmas (Astra+)** (`it_s_beginning_to_look_a_lot_like_christ`, 92.29 BPM, 318 KB)
 - **Queen - It's Late (Astra+)** (`it_s_late`, 184.57 BPM, 559 KB)
 - **Bobby Helms - Jingle Bell Rock (Astra+)** (`jingle_bell_rock`, 117.45 BPM, 197 KB)
 - **Bei dir - Kummer (Astra+)** (`kummer`, 152.0 BPM, 408 KB)
