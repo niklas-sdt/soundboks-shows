@@ -524,6 +524,15 @@
       "bytes": 329176
     },
     {
+      "id": "mistletoe",
+      "title": "Justin Bieber - Mistletoe (Astra+)",
+      "bpm": 162.005,
+      "durationMs": 183136,
+      "file": "shows/mistletoe.show.json",
+      "sha": "4ab460b505d2399b",
+      "bytes": 298556
+    },
+    {
       "id": "money_in_the_grave_x_last_christmas",
       "title": "Dorthy Kosmicki - Money In The Grave x Last Christmas (Astra+)",
       "bpm": 99.38,
