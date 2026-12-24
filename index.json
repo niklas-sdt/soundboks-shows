@@ -479,6 +479,15 @@
       "bytes": 298936
     },
     {
+      "id": "little_saint_nick",
+      "title": "The Beach Boys - Little Saint Nick (Astra+)",
+      "bpm": 129.2,
+      "durationMs": 128151,
+      "file": "shows/little_saint_nick.show.json",
+      "sha": "ea6ffc41ce319b5f",
+      "bytes": 192445
+    },
+    {
       "id": "lonely_this_christmas",
       "title": "Mud - Lonely This Christmas (Astra+)",
       "bpm": 99.38,
