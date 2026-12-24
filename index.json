@@ -713,6 +713,15 @@
       "bytes": 167681
     },
     {
+      "id": "thank_god_it_s_christmas",
+      "title": "Queen - Thank God It's Christmas (Astra+)",
+      "bpm": 71.78,
+      "durationMs": 262385,
+      "file": "shows/thank_god_it_s_christmas.show.json",
+      "sha": "c88bacc5f72ac7c7",
+      "bytes": 388557
+    },
+    {
       "id": "the_less_i_know_the_better",
       "title": "Tame Impala - The Less I Know The Better (Astra+)",
       "bpm": 117,
