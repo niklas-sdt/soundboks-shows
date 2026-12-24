@@ -362,6 +362,15 @@
       "bytes": 572247
     },
     {
+      "id": "it_s_the_most_wonderful_time_of_the_year",
+      "title": "Andy Williams - It's the Most Wonderful Time of the Year (Astra+)",
+      "bpm": 99.38,
+      "durationMs": 153554,
+      "file": "shows/it_s_the_most_wonderful_time_of_the_year.show.json",
+      "sha": "baa2e3edd9c1444d",
+      "bytes": 234431
+    },
+    {
       "id": "jingle_bell_rock",
       "title": "Bobby Helms - Jingle Bell Rock (Astra+)",
       "bpm": 117.45,
