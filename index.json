@@ -65,6 +65,15 @@
       "bytes": 341748
     },
     {
+      "id": "blue_christmas",
+      "title": "Elvis Presley - Blue Christmas (Astra+)",
+      "bpm": 95.7,
+      "durationMs": 130728,
+      "file": "shows/blue_christmas.show.json",
+      "sha": "208bbb6a6c1d7be3",
+      "bytes": 205140
+    },
+    {
       "id": "christmas_baby_please_come_home",
       "title": "Darlene Love - Christmas (Baby Please Come Home) (Astra+)",
       "bpm": 129.2,

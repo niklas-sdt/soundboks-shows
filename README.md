@@ -10,6 +10,7 @@ Pre-choreographed 40 Hz `SL_DIRECT` lightshow bundles auto-synced by the Soundbo
 - **Bad Bunny - BAILE INoLVIDABLE (Astra+)** (`baile_inolvidable`, 90 BPM, 540 KB)
 - **Murray Head - One Night in Bangkok (Astra+)** (`bangkok`, 108.679311 BPM, 345 KB)
 - **Justin Bieber, Nicki Minaj - Beauty and a Beat (Astra+)** (`beauty_and_a_beat`, 128 BPM, 334 KB)
+- **Elvis Presley - Blue Christmas (Astra+)** (`blue_christmas`, 95.7 BPM, 200 KB)
 - **Darlene Love - Christmas (Baby Please Come Home) (Astra+)** (`christmas_baby_please_come_home`, 129.2 BPM, 242 KB)
 - **Christmas Lights Coldplay (Astra+)** (`christmas_lights_coldplay`, 129.2 BPM, 360 KB)
 - **Taylor Swift - Christmas Tree Farm (Astra+)** (`christmas_tree_farm`, 134 BPM, 329 KB)
