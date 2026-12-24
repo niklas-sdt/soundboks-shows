@@ -677,6 +677,15 @@
       "bytes": 321472
     },
     {
+      "id": "underneath_the_tree",
+      "title": "Kelly Clarkson - Underneath the Tree (Astra+)",
+      "bpm": 80,
+      "durationMs": 230690,
+      "file": "shows/underneath_the_tree.show.json",
+      "sha": "fcd45d20c53bd80b",
+      "bytes": 341281
+    },
+    {
       "id": "we_found_love",
       "title": "Rihanna, Calvin Harris - We Found Love (Astra+)",
       "bpm": 129.2,
