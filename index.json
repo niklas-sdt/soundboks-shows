@@ -452,6 +452,15 @@
       "bytes": 292478
     },
     {
+      "id": "like_it_s_christmas",
+      "title": "Jonas Brothers - Like It's Christmas (Astra+)",
+      "bpm": 146,
+      "durationMs": 200992,
+      "file": "shows/like_it_s_christmas.show.json",
+      "sha": "d15dc98b96c3905b",
+      "bytes": 298936
+    },
+    {
       "id": "m_dchen_auf_dem_pferd",
       "title": "Luca-Dante Spadafora, Niklas Dee, Octavian, Peter Plate, Ulf Leo Sommer - M\u00e4dchen auf dem Pferd (Astra+)",
       "bpm": 170,

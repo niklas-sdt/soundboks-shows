@@ -53,6 +53,7 @@ Pre-choreographed 40 Hz `SL_DIRECT` lightshow bundles auto-synced by the Soundbo
 - **Lavern, Francis Lai - La leçon particulière (Astra+)** (`lecon`, 126 BPM, 235 KB)
 - **Dean Martin - Let It Snow! Let It Snow! Let It Snow! (Astra+)** (`let_it_snow_let_it_snow_let_it_snow`, 117.45 BPM, 176 KB)
 - **Avicii - Levels - Radio Edit (Astra+)** (`levels_radio_edit`, 126 BPM, 286 KB)
+- **Jonas Brothers - Like It's Christmas (Astra+)** (`like_it_s_christmas`, 146 BPM, 292 KB)
 - **Luca-Dante Spadafora, Niklas Dee, Octavian, Peter Plate, Ulf Leo Sommer - Mädchen auf dem Pferd (Astra+)** (`m_dchen_auf_dem_pferd`, 170 BPM, 232 KB)
 - **Mambo Number 5 (Astra+)** (`mambo_number_5`, 174.08264089813747 BPM, 318 KB)
 - **Nelly Furtado - Maneater (Astra+)** (`maneater`, 132.8 BPM, 375 KB)
