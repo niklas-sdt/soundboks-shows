@@ -12,6 +12,7 @@ Pre-choreographed 40 Hz `SL_DIRECT` lightshow bundles auto-synced by the Soundbo
 - **Justin Bieber, Nicki Minaj - Beauty and a Beat (Astra+)** (`beauty_and_a_beat`, 128 BPM, 334 KB)
 - **Darlene Love - Christmas (Baby Please Come Home) (Astra+)** (`christmas_baby_please_come_home`, 129.2 BPM, 242 KB)
 - **Christmas Lights Coldplay (Astra+)** (`christmas_lights_coldplay`, 129.2 BPM, 360 KB)
+- **Taylor Swift - Christmas Tree Farm (Astra+)** (`christmas_tree_farm`, 134 BPM, 329 KB)
 - **BUNT., Nate Traveller - Clouds (Astra+)** (`clouds`, 130 BPM, 233 KB)
 - **Flo Rida, David Guetta - Club Can't Handle Me (feat. David Guetta) (Astra+)** (`club_can_t_handle_me_feat_david_guetta`, 128 BPM, 346 KB)
 - **Elton John, Dua Lipa, PNAU - Cold Heart - PNAU Remix (Astra+)** (`cold_heart_pnau_remix`, 116 BPM, 292 KB)

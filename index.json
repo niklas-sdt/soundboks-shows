@@ -83,6 +83,15 @@
       "bytes": 368562
     },
     {
+      "id": "christmas_tree_farm",
+      "title": "Taylor Swift - Christmas Tree Farm (Astra+)",
+      "bpm": 134,
+      "durationMs": 225117,
+      "file": "shows/christmas_tree_farm.show.json",
+      "sha": "756a763e9c98e47c",
+      "bytes": 336924
+    },
+    {
       "id": "clouds",
       "title": "BUNT., Nate Traveller - Clouds (Astra+)",
       "bpm": 130,
