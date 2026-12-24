@@ -74,6 +74,15 @@
       "bytes": 205140
     },
     {
+      "id": "candy_cane_lane",
+      "title": "Sia - Candy Cane Lane (Astra+)",
+      "bpm": 130,
+      "durationMs": 212403,
+      "file": "shows/candy_cane_lane.show.json",
+      "sha": "4061c3fcadfb3702",
+      "bytes": 316085
+    },
+    {
       "id": "christmas_baby_please_come_home",
       "title": "Darlene Love - Christmas (Baby Please Come Home) (Astra+)",
       "bpm": 129.2,
