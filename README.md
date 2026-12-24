@@ -85,5 +85,6 @@ Pre-choreographed 40 Hz `SL_DIRECT` lightshow bundles auto-synced by the Soundbo
 - **Full Tac, Lil Mariko - Where's My Juul?? (feat. Lil Mariko) (Astra+)** (`where_s_my_juul_feat_lil_mariko`, 128 BPM, 170 KB)
 - **Ikkimel - WHO'S THAT (Astra+)** (`who_s_that`, 156 BPM, 207 KB)
 - **Nina Chuba - Wildberry Lillet (Astra+)** (`wildberry_lillet`, 70 BPM, 206 KB)
+- **Paul McCartney - Wonderful Christmastime (Astra+)** (`wonderful_christmastime`, 94.166 BPM, 378 KB)
 - **Melanie Thornton - Wonderful Dream (Holidays Are Coming) (Astra+)** (`wonderful_dream_holidays_are_coming`, 150 BPM, 332 KB)
 - **Daniel Leggs - Yesterday (Astra+)** (`yesterday`, 127.5 BPM, 223 KB)

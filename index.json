@@ -740,6 +740,15 @@
       "bytes": 210689
     },
     {
+      "id": "wonderful_christmastime",
+      "title": "Paul McCartney - Wonderful Christmastime (Astra+)",
+      "bpm": 94.166,
+      "durationMs": 260063,
+      "file": "shows/wonderful_christmastime.show.json",
+      "sha": "1abfeb5d9881a2b3",
+      "bytes": 387104
+    },
+    {
       "id": "wonderful_dream_holidays_are_coming",
       "title": "Melanie Thornton - Wonderful Dream (Holidays Are Coming) (Astra+)",
       "bpm": 150,
