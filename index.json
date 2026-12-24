@@ -137,6 +137,15 @@
       "bytes": 259003
     },
     {
+      "id": "cozy_little_christmas",
+      "title": "Katy Perry - Cozy Little Christmas (Astra+)",
+      "bpm": 136.0,
+      "durationMs": 182602,
+      "file": "shows/cozy_little_christmas.show.json",
+      "sha": "2f6ccf075349a1a4",
+      "bytes": 272731
+    },
+    {
       "id": "crystallized_feat_in_z",
       "title": "John Summit, In\u00e9z - crystallized (feat. In\u00e9z) (Astra+)",
       "bpm": 128,

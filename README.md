@@ -18,6 +18,7 @@ Pre-choreographed 40 Hz `SL_DIRECT` lightshow bundles auto-synced by the Soundbo
 - **Dexys Midnight Runners - Come On Eileen (Astra+)** (`come_on_eileen`, 105.76 BPM, 417 KB)
 - **coming home for christmas chris ria (Astra+)** (`coming_home_for_christmas_chris_ria`, 90.0578 BPM, 354 KB)
 - **Cono Puri (Astra+)** (`cono_puri`, 100 BPM, 253 KB)
+- **Katy Perry - Cozy Little Christmas (Astra+)** (`cozy_little_christmas`, 136.0 BPM, 266 KB)
 - **John Summit, Inéz - crystallized (feat. Inéz) (Astra+)** (`crystallized_feat_in_z`, 128 BPM, 313 KB)
 - **John Summit, Subtronics, Inéz - crystallized (feat. Inéz) - Subtronics Remix (Christmas Tree Showcase)** (`crystallized_subtronics_remix`, 135 BPM, 317 KB)
 - **Anna Kendrick - Cups (When I'm Gone) (Astra+)** (`cups_when_i_m_gone`, 130 BPM, 189 KB)
