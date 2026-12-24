@@ -227,6 +227,15 @@
       "bytes": 287817
     },
     {
+      "id": "feliz_navidad",
+      "title": "Jos\u00e9 Feliciano - Feliz Navidad (Astra+)",
+      "bpm": 152.0,
+      "durationMs": 183647,
+      "file": "shows/feliz_navidad.show.json",
+      "sha": "f70431b344c755ce",
+      "bytes": 280311
+    },
+    {
       "id": "finneas",
       "title": "Another year - Finneas (Astra+)",
       "bpm": 78.3,
