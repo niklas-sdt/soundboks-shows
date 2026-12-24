@@ -9,6 +9,7 @@ Pre-choreographed 40 Hz `SL_DIRECT` lightshow bundles auto-synced by the Soundbo
 - **Bad Bunny - BAILE INoLVIDABLE (Astra+)** (`baile_inolvidable`, 90 BPM, 540 KB)
 - **Murray Head - One Night in Bangkok (Astra+)** (`bangkok`, 108.679311 BPM, 345 KB)
 - **Justin Bieber, Nicki Minaj - Beauty and a Beat (Astra+)** (`beauty_and_a_beat`, 128 BPM, 334 KB)
+- **Darlene Love - Christmas (Baby Please Come Home) (Astra+)** (`christmas_baby_please_come_home`, 129.2 BPM, 242 KB)
 - **Christmas Lights Coldplay (Astra+)** (`christmas_lights_coldplay`, 129.2 BPM, 360 KB)
 - **BUNT., Nate Traveller - Clouds (Astra+)** (`clouds`, 130 BPM, 233 KB)
 - **Flo Rida, David Guetta - Club Can't Handle Me (feat. David Guetta) (Astra+)** (`club_can_t_handle_me_feat_david_guetta`, 128 BPM, 346 KB)
