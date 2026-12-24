@@ -479,6 +479,15 @@
       "bytes": 396351
     },
     {
+      "id": "rockin_around_the_christmas_tree",
+      "title": "Brenda Lee - Rockin' Around the Christmas Tree (Astra+)",
+      "bpm": 143.55,
+      "durationMs": 123773,
+      "file": "shows/rockin_around_the_christmas_tree.show.json",
+      "sha": "92ba3b5db8858a1a",
+      "bytes": 195562
+    },
+    {
       "id": "s_m",
       "title": "Rihanna - S&M (Astra+)",
       "bpm": 128,
