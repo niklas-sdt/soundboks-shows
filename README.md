@@ -45,6 +45,7 @@ Pre-choreographed 40 Hz `SL_DIRECT` lightshow bundles auto-synced by the Soundbo
 - **Bei dir - Kummer (Astra+)** (`kummer`, 152.0 BPM, 408 KB)
 - **Wham! - Last Christmas (Astra+)** (`last_christmas`, 106.86934991650833 BPM, 389 KB)
 - **Lavern, Francis Lai - La leçon particulière (Astra+)** (`lecon`, 126 BPM, 235 KB)
+- **Dean Martin - Let It Snow! Let It Snow! Let It Snow! (Astra+)** (`let_it_snow_let_it_snow_let_it_snow`, 117.45 BPM, 176 KB)
 - **Avicii - Levels - Radio Edit (Astra+)** (`levels_radio_edit`, 126 BPM, 286 KB)
 - **Luca-Dante Spadafora, Niklas Dee, Octavian, Peter Plate, Ulf Leo Sommer - Mädchen auf dem Pferd (Astra+)** (`m_dchen_auf_dem_pferd`, 170 BPM, 232 KB)
 - **Mambo Number 5 (Astra+)** (`mambo_number_5`, 174.08264089813747 BPM, 318 KB)

@@ -380,6 +380,15 @@
       "bytes": 240654
     },
     {
+      "id": "let_it_snow_let_it_snow_let_it_snow",
+      "title": "Dean Martin - Let It Snow! Let It Snow! Let It Snow! (Astra+)",
+      "bpm": 117.45,
+      "durationMs": 116820,
+      "file": "shows/let_it_snow_let_it_snow_let_it_snow.show.json",
+      "sha": "ac812fc822f5a0c5",
+      "bytes": 180146
+    },
+    {
       "id": "levels_radio_edit",
       "title": "Avicii - Levels - Radio Edit (Astra+)",
       "bpm": 126,
