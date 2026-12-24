@@ -13,6 +13,7 @@ Pre-choreographed 40 Hz `SL_DIRECT` lightshow bundles auto-synced by the Soundbo
 - **Flo Rida, David Guetta - Club Can't Handle Me (feat. David Guetta) (Astra+)** (`club_can_t_handle_me_feat_david_guetta`, 128 BPM, 346 KB)
 - **Elton John, Dua Lipa, PNAU - Cold Heart - PNAU Remix (Astra+)** (`cold_heart_pnau_remix`, 116 BPM, 292 KB)
 - **Dexys Midnight Runners - Come On Eileen (Astra+)** (`come_on_eileen`, 105.76 BPM, 417 KB)
+- **coming home for christmas chris ria (Astra+)** (`coming_home_for_christmas_chris_ria`, 90.0578 BPM, 354 KB)
 - **Cono Puri (Astra+)** (`cono_puri`, 100 BPM, 253 KB)
 - **John Summit, Inéz - crystallized (feat. Inéz) (Astra+)** (`crystallized_feat_in_z`, 128 BPM, 313 KB)
 - **John Summit, Subtronics, Inéz - crystallized (feat. Inéz) - Subtronics Remix (Christmas Tree Showcase)** (`crystallized_subtronics_remix`, 135 BPM, 317 KB)

@@ -92,6 +92,15 @@
       "bytes": 427008
     },
     {
+      "id": "coming_home_for_christmas_chris_ria",
+      "title": "coming home for christmas chris ria (Astra+)",
+      "bpm": 90.0578,
+      "durationMs": 237053,
+      "file": "shows/coming_home_for_christmas_chris_ria.show.json",
+      "sha": "9c8fd4d086aba39f",
+      "bytes": 362462
+    },
+    {
       "id": "cono_puri",
       "title": "Cono Puri (Astra+)",
       "bpm": 100,
@@ -340,7 +349,7 @@
       "bpm": 99.38,
       "durationMs": 176666,
       "file": "shows/money_in_the_grave_x_last_christmas.show.json",
-      "sha": "0249db62cea2d808",
+      "sha": "1325ef8fbed6ea36",
       "bytes": 265072
     },
     {
