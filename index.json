@@ -110,6 +110,15 @@
       "bytes": 336924
     },
     {
+      "id": "christmas_wrapping",
+      "title": "The Waitresses - Christmas Wrapping (Astra+)",
+      "bpm": 117.45,
+      "durationMs": 271777,
+      "file": "shows/christmas_wrapping.show.json",
+      "sha": "393725e0bb923e9a",
+      "bytes": 407932
+    },
+    {
       "id": "clouds",
       "title": "BUNT., Nate Traveller - Clouds (Astra+)",
       "bpm": 130,
