@@ -542,6 +542,15 @@
       "bytes": 339337
     },
     {
+      "id": "santa_tell_me",
+      "title": "Ariana Grande - Santa Tell Me (Astra+)",
+      "bpm": 96,
+      "durationMs": 204080,
+      "file": "shows/santa_tell_me.show.json",
+      "sha": "1d89cdff63b5b1cf",
+      "bytes": 338167
+    },
+    {
       "id": "schreien_turbo_remix",
       "title": "Paula Carolina, Marti Fischer - Schreien! - Turbo Remix (Astra+)",
       "bpm": 182,
