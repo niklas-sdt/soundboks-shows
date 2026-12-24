@@ -290,6 +290,15 @@
       "bytes": 346565
     },
     {
+      "id": "happy_xmas_war_is_over",
+      "title": "John Lennon - Happy Xmas (War Is Over) (Astra+)",
+      "bpm": 143.55,
+      "durationMs": 212055,
+      "file": "shows/happy_xmas_war_is_over.show.json",
+      "sha": "98b648904d2da51b",
+      "bytes": 314629
+    },
+    {
       "id": "heaven_takes_you_home",
       "title": "Swedish House Mafia, Constance Power - Heaven Takes You Home (feat. Connie Constance) (Astra+)",
       "bpm": 125,

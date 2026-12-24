@@ -35,6 +35,7 @@ Pre-choreographed 40 Hz `SL_DIRECT` lightshow bundles auto-synced by the Soundbo
 - **ABBA - Gimme! Gimme! Gimme! (A Man After Midnight) (Astra+)** (`gimme_gimme_gimme`, 120 BPM, 423 KB)
 - **Nina Chuba - Glatteis (Astra+)** (`glatteis`, 135 BPM, 293 KB)
 - **Swedish House Mafia, Lykke Li - Happiness Is So Sad (Astra+)** (`happiness_is_so_sad`, 134 BPM, 338 KB)
+- **John Lennon - Happy Xmas (War Is Over) (Astra+)** (`happy_xmas_war_is_over`, 143.55 BPM, 307 KB)
 - **Swedish House Mafia, Constance Power - Heaven Takes You Home (feat. Connie Constance) (Astra+)** (`heaven_takes_you_home`, 125 BPM, 312 KB)
 - **Angeldrive Studios - Hellfire's Burning (Astra+)** (`hellfire_s_burning`, 88 BPM, 472 KB)
 - **Ich glaub ich lieb dich ich lieb dich nicht (Astra+)** (`ich_glaub_ich_lieb_dich_ich_lieb_dich_ni`, 100.30929 BPM, 321 KB)
