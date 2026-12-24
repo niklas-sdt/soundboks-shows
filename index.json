@@ -308,6 +308,15 @@
       "bytes": 418291
     },
     {
+      "id": "last_christmas",
+      "title": "Wham! - Last Christmas (Astra+)",
+      "bpm": 106.86934991650833,
+      "durationMs": 267238,
+      "file": "shows/last_christmas.show.json",
+      "sha": "099522fc10143247",
+      "bytes": 398571
+    },
+    {
       "id": "lecon",
       "title": "Lavern, Francis Lai - La le\u00e7on particuli\u00e8re (Astra+)",
       "bpm": 126,

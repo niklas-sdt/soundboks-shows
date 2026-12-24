@@ -37,6 +37,7 @@ Pre-choreographed 40 Hz `SL_DIRECT` lightshow bundles auto-synced by the Soundbo
 - **Ich glaub ich lieb dich ich lieb dich nicht (Astra+)** (`ich_glaub_ich_lieb_dich_ich_lieb_dich_ni`, 100.30929 BPM, 321 KB)
 - **Queen - It's Late (Astra+)** (`it_s_late`, 184.57 BPM, 559 KB)
 - **Bei dir - Kummer (Astra+)** (`kummer`, 152.0 BPM, 408 KB)
+- **Wham! - Last Christmas (Astra+)** (`last_christmas`, 106.86934991650833 BPM, 389 KB)
 - **Lavern, Francis Lai - La leçon particulière (Astra+)** (`lecon`, 126 BPM, 235 KB)
 - **Avicii - Levels - Radio Edit (Astra+)** (`levels_radio_edit`, 126 BPM, 286 KB)
 - **Luca-Dante Spadafora, Niklas Dee, Octavian, Peter Plate, Ulf Leo Sommer - Mädchen auf dem Pferd (Astra+)** (`m_dchen_auf_dem_pferd`, 170 BPM, 232 KB)
