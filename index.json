@@ -596,6 +596,15 @@
       "bytes": 406140
     },
     {
+      "id": "twenty_one_pilots",
+      "title": "Christmas saves the year - Twenty One Pilots (Astra+)",
+      "bpm": 80.75,
+      "durationMs": 212509,
+      "file": "shows/twenty_one_pilots.show.json",
+      "sha": "b77d39c139916aee",
+      "bytes": 321472
+    },
+    {
       "id": "we_found_love",
       "title": "Rihanna, Calvin Harris - We Found Love (Astra+)",
       "bpm": 129.2,
