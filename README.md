@@ -27,6 +27,7 @@ Pre-choreographed 40 Hz `SL_DIRECT` lightshow bundles auto-synced by the Soundbo
 - **The Pogues, Kirsty MacColl - Fairytale of New York (feat. Kirsty MacColl) (Astra+)** (`fairytale_of_new_york_feat_kirsty_maccol`, 78.3 BPM, 392 KB)
 - **Gorillaz - Feel Good Inc. (Astra+)** (`feel_good_inc`, 92.29 BPM, 323 KB)
 - **Travis Scott, Playboi Carti - FE!N (Astra+)** (`fein`, 148 BPM, 281 KB)
+- **Another year - Finneas (Astra+)** (`finneas`, 78.3 BPM, 384 KB)
 - **Goran Bregović - Gas Gas (Astra+)** (`gas_gas`, 171 BPM, 274 KB)
 - **ABBA - Gimme! Gimme! Gimme! (A Man After Midnight) (Astra+)** (`gimme_gimme_gimme`, 120 BPM, 423 KB)
 - **Nina Chuba - Glatteis (Astra+)** (`glatteis`, 135 BPM, 293 KB)

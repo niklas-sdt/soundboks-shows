@@ -218,6 +218,15 @@
       "bytes": 287817
     },
     {
+      "id": "finneas",
+      "title": "Another year - Finneas (Astra+)",
+      "bpm": 78.3,
+      "durationMs": 257927,
+      "file": "shows/finneas.show.json",
+      "sha": "f491c2c61770f31b",
+      "bytes": 392782
+    },
+    {
       "id": "gas_gas",
       "title": "Goran Bregovi\u0107 - Gas Gas (Astra+)",
       "bpm": 171,
