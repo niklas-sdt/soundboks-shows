@@ -263,6 +263,15 @@
       "bytes": 329594
     },
     {
+      "id": "es_schneit",
+      "title": "Rolf Zuckowski - Es schneit (Astra+)",
+      "bpm": 120,
+      "durationMs": 130148,
+      "file": "shows/es_schneit.show.json",
+      "sha": "920266c6ec800840",
+      "bytes": 197973
+    },
+    {
       "id": "europapa",
       "title": "Joost - Europapa (Astra+)",
       "bpm": 160,

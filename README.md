@@ -32,6 +32,7 @@ Pre-choreographed 40 Hz `SL_DIRECT` lightshow bundles auto-synced by the Soundbo
 - **Ian Asher, Olly Alexander - Desire (Astra+)** (`desire`, 138 BPM, 235 KB)
 - **Kendrick Lamar - DNA. (Astra+)** (`dna`, 140 BPM, 293 KB)
 - **Band Aid - Do They Know It's Christmas? (Astra+)** (`do_they_know_it_s_christmas`, 117.45 BPM, 322 KB)
+- **Rolf Zuckowski - Es schneit (Astra+)** (`es_schneit`, 120 BPM, 193 KB)
 - **Joost - Europapa (Astra+)** (`europapa`, 160 BPM, 244 KB)
 - **The Pogues, Kirsty MacColl - Fairytale of New York (feat. Kirsty MacColl) (Astra+)** (`fairytale_of_new_york_feat_kirsty_maccol`, 78.3 BPM, 392 KB)
 - **Gorillaz - Feel Good Inc. (Astra+)** (`feel_good_inc`, 92.29 BPM, 323 KB)
