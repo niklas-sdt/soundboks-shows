@@ -11,6 +11,15 @@
       "bytes": 222485
     },
     {
+      "id": "a_holly_jolly_christmas",
+      "title": "Burl Ives - A Holly Jolly Christmas (Astra+)",
+      "bpm": 143.55,
+      "durationMs": 135615,
+      "file": "shows/a_holly_jolly_christmas.show.json",
+      "sha": "ccf1ba5853e08a41",
+      "bytes": 206164
+    },
+    {
       "id": "all_i_want_for_christmas_is_you",
       "title": "Mariah Carey - All I Want for Christmas Is You (Astra+)",
       "bpm": 150.0375,

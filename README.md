@@ -4,6 +4,7 @@ Pre-choreographed 40 Hz `SL_DIRECT` lightshow bundles auto-synced by the Soundbo
 
 ## Available Shows
 - **Jaques Raupé, Felix Harrer - 3 Haselnüsse (Astra+)** (`3_haseln_sse`, 150 BPM, 217 KB)
+- **Burl Ives - A Holly Jolly Christmas (Astra+)** (`a_holly_jolly_christmas`, 143.55 BPM, 201 KB)
 - **Mariah Carey - All I Want for Christmas Is You (Astra+)** (`all_i_want_for_christmas_is_you`, 150.0375 BPM, 352 KB)
 - **horsegiirL - an apple a day (Astra+)** (`apple`, 170 BPM, 458 KB)
 - **Bad Bunny - BAILE INoLVIDABLE (Astra+)** (`baile_inolvidable`, 90 BPM, 540 KB)
