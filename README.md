@@ -56,6 +56,7 @@ Pre-choreographed 40 Hz `SL_DIRECT` lightshow bundles auto-synced by the Soundbo
 - **Nelly Furtado - Maneater (Astra+)** (`maneater`, 132.8 BPM, 375 KB)
 - **Boney M. - Mary's Boy Child / Oh My Lord (Astra+)** (`mary_s_boy_child_oh_my_lord`, 112.35 BPM, 354 KB)
 - **Black Eyed Peas - Meet Me Halfway (Astra+)** (`meet_me_halfway`, 130 BPM, 410 KB)
+- **Ed Sheeran, Elton John - Merry Christmas (Astra+)** (`merry_christmas`, 112.35 BPM, 300 KB)
 - **Shakin' Stevens - Merry Christmas Everyone (Astra+)** (`merry_christmas_everyone`, 103.36 BPM, 326 KB)
 - **Slade - Merry Xmas Everybody (Astra+)** (`merry_xmas_everybody`, 129.2 BPM, 321 KB)
 - **Dorthy Kosmicki - Money In The Grave x Last Christmas (Astra+)** (`money_in_the_grave_x_last_christmas`, 99.38 BPM, 259 KB)

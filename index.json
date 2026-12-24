@@ -479,6 +479,15 @@
       "bytes": 419676
     },
     {
+      "id": "merry_christmas",
+      "title": "Ed Sheeran, Elton John - Merry Christmas (Astra+)",
+      "bpm": 112.35,
+      "durationMs": 208549,
+      "file": "shows/merry_christmas.show.json",
+      "sha": "3c45c0c1ea40a85c",
+      "bytes": 307664
+    },
+    {
       "id": "merry_christmas_everyone",
       "title": "Shakin' Stevens - Merry Christmas Everyone (Astra+)",
       "bpm": 103.36,
