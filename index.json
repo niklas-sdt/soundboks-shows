@@ -353,6 +353,15 @@
       "bytes": 328700
     },
     {
+      "id": "in_der_weihnachtsb_ckerei",
+      "title": "Rolf Zuckowski - In der Weihnachtsb\u00e4ckerei (Astra+)",
+      "bpm": 143.55,
+      "durationMs": 156572,
+      "file": "shows/in_der_weihnachtsb_ckerei.show.json",
+      "sha": "b0d6a2a07f5edac8",
+      "bytes": 232802
+    },
+    {
       "id": "it_s_beginning_to_look_a_lot_like_christ",
       "title": "Michael Bubl\u00e9 - It's Beginning to Look a Lot Like Christmas (Astra+)",
       "bpm": 92.29,

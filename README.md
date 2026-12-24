@@ -42,6 +42,7 @@ Pre-choreographed 40 Hz `SL_DIRECT` lightshow bundles auto-synced by the Soundbo
 - **Angeldrive Studios - Hellfire's Burning (Astra+)** (`hellfire_s_burning`, 88 BPM, 472 KB)
 - **Wizzard - I Wish It Could Be Christmas Everyday (Astra+)** (`i_wish_it_could_be_christmas_everyday`, 136.0 BPM, 417 KB)
 - **Ich glaub ich lieb dich ich lieb dich nicht (Astra+)** (`ich_glaub_ich_lieb_dich_ich_lieb_dich_ni`, 100.30929 BPM, 321 KB)
+- **Rolf Zuckowski - In der Weihnachtsbäckerei (Astra+)** (`in_der_weihnachtsb_ckerei`, 143.55 BPM, 227 KB)
 - **Michael Bublé - It's Beginning to Look a Lot Like Christmas (Astra+)** (`it_s_beginning_to_look_a_lot_like_christ`, 92.29 BPM, 318 KB)
 - **Queen - It's Late (Astra+)** (`it_s_late`, 184.57 BPM, 559 KB)
 - **Andy Williams - It's the Most Wonderful Time of the Year (Astra+)** (`it_s_the_most_wonderful_time_of_the_year`, 99.38 BPM, 229 KB)
