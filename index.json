@@ -596,6 +596,15 @@
       "bytes": 195562
     },
     {
+      "id": "run_rudolph_run",
+      "title": "Chuck Berry - Run Rudolph Run (Astra+)",
+      "bpm": 152.0,
+      "durationMs": 164885,
+      "file": "shows/run_rudolph_run.show.json",
+      "sha": "100d42a19baa90b3",
+      "bytes": 250705
+    },
+    {
       "id": "s_m",
       "title": "Rihanna - S&M (Astra+)",
       "bpm": 128,
