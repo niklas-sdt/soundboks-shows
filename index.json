@@ -911,6 +911,15 @@
       "bytes": 173905
     },
     {
+      "id": "white_christmas",
+      "title": "Bing Crosby - White Christmas (Astra+)",
+      "bpm": 95.7,
+      "durationMs": 180349,
+      "file": "shows/white_christmas.show.json",
+      "sha": "64e30137d0d2c1d0",
+      "bytes": 273681
+    },
+    {
       "id": "who_s_that",
       "title": "Ikkimel - WHO'S THAT (Astra+)",
       "bpm": 156,
