@@ -596,6 +596,15 @@
       "bytes": 466564
     },
     {
+      "id": "step_into_christmas",
+      "title": "Elton John - Step Into Christmas (Astra+)",
+      "bpm": 143.55,
+      "durationMs": 269780,
+      "file": "shows/step_into_christmas.show.json",
+      "sha": "7b74250c477814f9",
+      "bytes": 398493
+    },
+    {
       "id": "storm_ii",
       "title": "GENER8ION, Yung Lean - STORM II (Astra+)",
       "bpm": 137,
