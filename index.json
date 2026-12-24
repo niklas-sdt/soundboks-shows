@@ -740,6 +740,15 @@
       "bytes": 275405
     },
     {
+      "id": "snowman",
+      "title": "Sia - Snowman (Astra+)",
+      "bpm": 69.84,
+      "durationMs": 165999,
+      "file": "shows/snowman.show.json",
+      "sha": "6c82c3162fe0ddfe",
+      "bytes": 265721
+    },
+    {
       "id": "step_into_christmas",
       "title": "Elton John - Step Into Christmas (Astra+)",
       "bpm": 143.55,
