@@ -659,6 +659,15 @@
       "bytes": 466564
     },
     {
+      "id": "sleigh_ride",
+      "title": "The Ronettes - Sleigh Ride (Astra+)",
+      "bpm": 92.29,
+      "durationMs": 182184,
+      "file": "shows/sleigh_ride.show.json",
+      "sha": "0e439457b0c38792",
+      "bytes": 275405
+    },
+    {
       "id": "step_into_christmas",
       "title": "Elton John - Step Into Christmas (Astra+)",
       "bpm": 143.55,
