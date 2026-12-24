@@ -91,6 +91,7 @@ Pre-choreographed 40 Hz `SL_DIRECT` lightshow bundles auto-synced by the Soundbo
 - **Peter Gabriel - Sledgehammer (Astra+)** (`sledgehammer`, 96.5276 BPM, 456 KB)
 - **The Ronettes - Sleigh Ride (Astra+)** (`sleigh_ride`, 92.29 BPM, 269 KB)
 - **Sia - Snowman (Astra+)** (`snowman`, 69.84 BPM, 259 KB)
+- **East 17 - Stay Another Day (Astra+)** (`stay_another_day`, 129.2 BPM, 387 KB)
 - **Elton John - Step Into Christmas (Astra+)** (`step_into_christmas`, 143.55 BPM, 389 KB)
 - **GENER8ION, Yung Lean - STORM II (Astra+)** (`storm_ii`, 137 BPM, 259 KB)
 - **Tau mich auf (Astra+)** (`tau_mich_auf`, 125.0 BPM, 164 KB)

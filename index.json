@@ -794,6 +794,15 @@
       "bytes": 265721
     },
     {
+      "id": "stay_another_day",
+      "title": "East 17 - Stay Another Day (Astra+)",
+      "bpm": 129.2,
+      "durationMs": 266054,
+      "file": "shows/stay_another_day.show.json",
+      "sha": "62075e49694afeb1",
+      "bytes": 395871
+    },
+    {
       "id": "step_into_christmas",
       "title": "Elton John - Step Into Christmas (Astra+)",
       "bpm": 143.55,
